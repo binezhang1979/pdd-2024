@@ -1,0 +1,149 @@
+Risks Related to Our ADSs
+The trading price of our ADSs may be volatile, which could result in substantial losses to investors.
+Since our ADSs became listed on the Nasdaq Global Select Market on July 26, 2018, the trading price of our ADSs has fluctuated significantly. The trading price of our
+ADSs may be volatile and could fluctuate widely due to factors beyond our control. This may happen because of broad market and industry factors, including the performance and
+fluctuation of the market prices of other companies with business operations located in China that have listed their securities in the United States. The trading performances of these
+other companies’ securities, including internet and e-commerce companies, may affect the attitudes of investors toward similar companies listed in the United States, which
+consequently may impact the trading performance of our ADSs, regardless of our actual operating performance. In addition, any negative news or perceptions about inadequate
+corporate governance practices or fraudulent accounting, corporate structure or matters of these other companies may also negatively affect the attitudes of investors towards
+companies with business operations in China in general, including us, regardless of our conduct. In addition, securities markets may from time to time experience significant price
+and volume fluctuations that are not related to our operating performance, such as the large decline in share prices in the United States, which may have a material and adverse
+effect on the trading price of our ADSs. In addition to market and industry factors, the price and trading volume for our ADSs may be highly volatile for factors specific to our own
+operations, including the following:
+● 	variations in our revenues, earnings and cash flow;
+● 	announcements of new investments, acquisitions, strategic partnerships or joint ventures by us or our competitors;
+● 	announcements of new offerings, solutions and expansions by us or our competitors;
+● 	changes in financial estimates by securities analysts;
+● 	detrimental adverse publicity about us, our brands, our services or our industry;
+● 	additions or departures of key personnel;
+● 	release of lock-up or other transfer restrictions on our outstanding equity securities or sales of additional equity securities;
+● 	convertible arbitrage strategy employed by certain investors in the convertible notes offered in the 2025 Notes, including related short selling of our ADS; and
+● 	potential litigation or regulatory investigations.
+Any of these factors may result in large and sudden changes in the volume and price at which our ADSs will trade.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	64/180
+
+Table of Contents
+62
+In the past, shareholders of public companies have often brought securities class action suits against those companies following periods of instability in the market price of
+their securities, such as the putative class action lawsuits we disclosed in the “Item 8. Financial Information—A. Consolidated Statements and Other Financial Information—Legal
+Proceedings.” These putative class action suits could divert a significant amount of our management’s attention and other resources from our business and operations and require us
+to incur significant expenses to defend the suits, which could harm our results of operations. Moreover, these class action suits, whether or not successful, could harm our
+reputation and restrict our ability to raise capital in the future. In addition, if a claim is successfully made against us, we may be required to pay significant damages or
+indemnification claims, which could have a material adverse effect on our financial condition and results of operations.
+Conversion of the 2025 Notes may dilute the ownership interest of the existing shareholders, including holders who had previously converted their 2025 Notes.
+The conversion of some or all of the 2025 Notes, will dilute the ownership interests of existing shareholders and existing holders of our ADSs. Any sales in the public
+market of the ADSs, if any, issuable upon such conversion may increase the opportunities to create short positions with respect to the ADSs, which could adversely affect prevailing
+market prices of our ADSs. In addition, the existence of the 2025 Notes may encourage short selling by market participants because the conversion of the 2025 Notes could depress
+the price of our ADSs. The price of our ADSs could be affected by possible sales of our ADSs by investors who view the 2025 Notes as a more attractive means of equity
+participation in us and by hedging or arbitrage trading activity, which we expect to occur involving our ADSs.
+If securities or industry analysts do not publish research or reports about our business, or if they adversely change their recommendations regarding our ADSs, the market
+price for our ADSs and trading volume could decline.
+The trading market for our ADSs will be influenced by research or reports that industry or securities analysts publish about our business. If one or more analysts who
+cover us downgrade our ADSs, the market price for our ADSs would likely decline. If one or more of these analysts cease to cover us or fail to regularly publish reports on us, we
+could lose visibility in the financial markets, which in turn could cause the market price or trading volume for our ADSs to decline.
+Techniques employed by short sellers may drive down the market price of the ADSs.
+Short selling is the practice of selling securities that a seller does not own but rather has borrowed from a third party with the intention of buying identical securities back
+at a later date to return to the lender. Short sellers hope to profit from a decline in the value of the securities between the sale of the borrowed securities and the purchase of the
+replacement shares, as short sellers expect to pay less in that purchase than they received in the sale. As it is in short sellers’ interest for the price of the security to decline, many
+short sellers publish, or arrange for the publication of, negative opinions and allegations regarding the issuer and its business prospects in order to create negative market
+momentum and generate profits for themselves after selling a security short. These short attacks have, in the past, led to selling of shares in the market.
+We have been the subject of short selling, and it is not clear what long-term effect such negative publicity could have on us. We may also be subject to short seller attacks
+from time to time in the future. If we were to become the subject of any unfavorable allegations, whether such allegations are proven to be true or untrue, we may have to expend a
+significant amount of resources to investigate such allegations and/or defend ourselves. While we would strongly defend against any such short seller attacks, we may be
+constrained in the manner in which we can proceed against the short sellers by principles of freedom of speech, applicable state law or issues of commercial confidentiality. Such a
+situation could be costly and time-consuming, and could divert management’s attention from the day-to-day operations of our company. Even if such allegations are ultimately
+proven to be groundless, allegations against us could severely impact the market price of our ADSs and our business operations.
+The sale or availability for sale of substantial amounts of our ADSs could adversely affect their market price.
+Sales of substantial amounts of our ADSs in the public market or the perception that these sales could occur, could adversely affect the market price of our ADSs and could
+materially impair our ability to raise capital through equity offerings in the future. We cannot predict what effect, if any, market sales of securities held by our significant
+shareholders or any other shareholder or the availability of these securities for future sale will have on the market price of our ADSs.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	65/180
+
+Table of Contents
+63
+Because we do not expect to pay dividends in the foreseeable future, you must rely on a price appreciation of our ADSs for return on your investment.
+We currently intend to retain most, if not all, of our available funds and any future earnings to fund the development and growth of our business. As a result, we do not
+expect to pay any cash dividends in the foreseeable future. Therefore, you should not rely on an investment in our ADSs as a source for any future dividend income.
+Our board of directors has complete discretion as to whether to distribute dividends, subject to certain requirements of Cayman Islands law. In addition, our shareholders
+may by ordinary resolution declare a dividend, but no dividend may exceed the amount recommended by our directors. Under Cayman Islands law, a Cayman Islands company
+may pay a dividend out of either profit or share premium account, provided that in no circumstances may a dividend be paid if this would result in the company being unable to pay
+its debts as they fall due in the ordinary course of business. Even if our board of directors decides to declare and pay dividends, the timing, amount and form of future dividends, if
+any, will depend on our future results of operations and cash flow, our capital requirements and surplus, the amount of distributions, if any, we receive from our subsidiaries, our
+financial condition, contractual restrictions and other factors deemed relevant by our board of directors. Accordingly, the return on your investment in our ADSs will likely depend
+entirely upon any future price appreciation of our ADSs. There is no guarantee that our ADSs will appreciate in value or even maintain the price at which you purchased the ADSs.
+You may not realize a return on your investment in our ADSs and you may even lose your entire investment in our ADSs.
+Our memorandum and articles of association contain anti-takeover provisions that could have a material adverse effect on the rights of holders of our ordinary shares and
+ADSs.
+Our currently effective memorandum and articles of association contain provisions to limit the ability of others to acquire control of our company or cause us to engage in
+change-of-control transactions. These provisions could have the effect of depriving our shareholders of an opportunity to sell their shares at a premium over prevailing market
+prices by discouraging third parties from seeking to obtain control of our company in a tender offer or similar transaction. Our board of directors has the authority, without further
+action by our shareholders, to issue preferred shares in one or more series and to fix their designations, powers, preferences, privileges, and relative participating, optional or special
+rights and the qualifications, limitations or restrictions, including dividend rights, conversion rights, voting rights, terms of redemption and liquidation preferences, any or all of
+which may be greater than the rights associated with our ordinary shares, in the form of ADS or otherwise. Preferred shares could be issued quickly with terms calculated to delay
+or prevent a change in control of our company or make removal of management more difficult. If our board of directors decides to issue preferred shares, the price of our ADSs
+may fall and the voting and other rights of the holders of our ordinary shares and ADSs may be materially and adversely affected.
+You may face difficulties in protecting your interests, and your ability to protect your rights through U.S. courts may be limited, because we are incorporated under Cayman
+Islands law.
+We are an exempted company incorporated under the laws of the Cayman Islands. Our corporate affairs are governed by our memorandum and articles of association, the
+Companies Act (As Revised) of the Cayman Islands and the common law of the Cayman Islands. The rights of shareholders to take action against our directors, actions by our
+minority shareholders and the fiduciary duties of our directors to us under Cayman Islands law are to a large extent governed by the common law of the Cayman Islands. The
+common law of the Cayman Islands is derived in part from comparatively limited judicial precedent in the Cayman Islands as well as from the common law of England, the
+decisions of whose courts are of persuasive authority, but are not binding, on a court in the Cayman Islands. The rights of our shareholders and the fiduciary duties of our directors
+under Cayman Islands law are not as clearly established as they would be under statutes or judicial precedent in some jurisdictions in the United States. In particular, the Cayman
+Islands has a less developed body of securities laws than the United States. Some U.S. states, such as Delaware, have more fully developed and judicially interpreted bodies of
+corporate law than the Cayman Islands. In addition, Cayman Islands companies may not have standing to initiate a shareholder derivative action in a federal court of the United
+States.
+Shareholders of Cayman Islands exempted companies like us have no general rights under Cayman Islands law to inspect corporate records (except the memorandum and
+articles of association, the register of mortgages and charges and any special resolutions passed by the shareholders) or to obtain copies of lists of shareholders of these companies.
+Our directors have discretion under our currently effective articles of association to determine whether or not, and under what conditions, our corporate records may be inspected
+by our shareholders, but are not obliged to make them available to our shareholders. This may make it more difficult for you to obtain the information needed to establish any facts
+necessary for a shareholder motion or to solicit proxies from other shareholders in connection with a proxy contest.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	66/180
+
+Table of Contents
+64
+As a result of all of the above, our public shareholders may have more difficulty in protecting their interests in the face of actions taken by management, members of the
+board of directors or controlling shareholders than they would as public shareholders of a company incorporated in the United States.
+ADSs holders may not be entitled to a jury trial with respect to claims arising under the deposit agreements, which could result in less favorable outcomes to the plaintiff(s) in
+any such action.
+The deposit agreements governing the ADSs representing our ordinary shares provide that, subject to the depositary’s right to require a claim to be submitted to arbitration,
+the federal or state courts in the City of New York have exclusive jurisdiction to hear and determine claims arising under the deposit agreements and in that regard, to the fullest
+extent permitted by law, ADS holders waive the right to a jury trial of any claim they may have against us or the depositary arising out of or relating to our shares, the ADSs or the
+deposit agreements, including any claim under the U.S. federal securities laws.
+If we or the depositary opposed a jury trial demand based on the waiver, the court would determine whether the waiver was enforceable based on the facts and
+circumstances of that case in accordance with the applicable U.S. state and federal law. To our knowledge, the enforceability of a contractual pre-dispute jury trial waiver in
+connection with claims arising under the U.S. federal securities laws has not been finally adjudicated by the United States Supreme Court. However, based on past court decisions,
+we believe that a contractual pre-dispute jury trial waiver provision is generally enforceable, including under the laws of the State of New York, which govern the deposit
+agreements. In determining whether to enforce a contractual pre-dispute jury trial waiver provision, courts will generally consider whether a party knowingly, intelligently and
+voluntarily waived the right to a jury trial. We believe that this is the case with respect to the deposit agreements and the ADSs. It is advisable that you consult legal counsel
+regarding the jury waiver provision under the deposit agreements before investing in the ADSs.
+If you or any other holders or beneficial owners of ADSs bring a claim against us or the depositary in connection with matters arising under the deposit agreements or the
+ADSs, including claims under U.S. federal securities laws, you or such other holder or beneficial owner may not be entitled to a jury trial with respect to such claims, which may
+have the effect of limiting and discouraging lawsuits against us and/or the depositary. If a lawsuit is brought against us and/or the depositary under the deposit agreements, it may
+be heard only by a judge or justice of the applicable trial court, which would be conducted according to different civil procedures and may result in different outcomes than a trial
+by jury would have had, including results that could be less favorable to the plaintiff(s) in any such action.
+Nevertheless, if this jury trial waiver provision is not enforced, to the extent a court action proceeds, it would proceed under the terms of the deposit agreements with a
+jury trial. No condition, stipulation or provision of the deposit agreements or ADSs serves as a waiver by any holder or beneficial owner of ADSs or by us or the depositary of
+compliance with the U.S. federal securities laws and the rules and regulations promulgated thereunder.
+Certain judgments obtained against us by our shareholders may not be enforceable.
+We are a Cayman Islands exempted company and a significant portion of our assets are located outside of the United States. A significant portion of our business is
+conducted outside the United States. In addition, most of our current directors and officers are nationals and residents of countries other than the United States. A significant portion
+of the assets of these persons may be located outside the United States. As a result, it may be difficult or impossible for you to bring an action against us or against these individuals
+in the United States in the event that you believe that your rights have been infringed upon under the U.S. federal securities laws or otherwise. Even if you are successful in
+bringing an action of this kind, the laws of the Cayman Islands and of China may render you unable to enforce a judgment against our assets or the assets of our directors and
+officers.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	67/180
+
+Table of Contents
+65
+The voting rights of holders of ADSs are limited by the terms of the deposit agreements, and you may not be able to exercise your right to vote your Class A ordinary shares.
+Holders of ADSs do not have the same rights as our registered shareholders. As a holder of our ADSs, you will not have any direct right to attend general meetings of our
+shareholders or to cast any votes at such meetings. As an ADS holder, you will only be able to exercise the voting rights carried by the underlying Class A ordinary shares
+represented by your ADSs indirectly by giving voting instructions to the depositary in accordance with the provisions of the deposit agreement. Under the deposit agreements, you
+may vote only by giving voting instructions to the depositary. Upon receipt of your voting instructions, the depositary will try, as far as is practicable, to vote the underlying Class A
+ordinary shares represented by your ADSs in accordance with your instructions. If we ask for your instructions, then upon receipt of your voting instructions, the depositary will try
+to vote the underlying Class A ordinary 

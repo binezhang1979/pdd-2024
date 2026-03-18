@@ -1,0 +1,877 @@
+
+=== PAGE 46 ===
+Table of Contents
+43
+In addition, the interests of the PDD Partnership may not coincide with your interests, including certain managerial decisions such as partner compensation. For example,
+each year, once an aggregate bonus pool is approved by the board of directors, the partnership committee of the PDD Partnership will make further determinations as to, among
+other things, the allocation of the current bonus pool among all partners and these allocations may not be entirely aligned with the interest of shareholders who are not partners.
+Because the partners may be largely comprised of members of our management team, the PDD Partnership and its executive director nominees may focus on the operational and
+financial results that may differ from the expectations and desires of shareholders. To the extent that the interests of the PDD Partnership differ from your interests on certain
+matters, you may be disadvantaged.
+We rely on contractual arrangements with the VIE and its shareholders for a large portion of our business operations, which may not be as effective as direct ownership in
+providing operational control.
+The VIE and its subsidiaries contributed 56.2%, 45.7% and 22.5% of our consolidated total revenues in 2022, 2023 and 2024, respectively. We have relied and expect to
+continue to rely on contractual arrangements with the VIE and its shareholders to conduct our business in the PRC. For a description of these contractual arrangements, see “Item 4.
+Information on the Company—C. Organizational Structure.” These contractual arrangements may not be as effective as direct ownership in providing us with control over the VIE
+and its subsidiaries. For example, the VIE and its shareholders could breach their contractual arrangements with us by, among other things, failing to conduct their operations in an
+acceptable manner or taking other actions that are detrimental to our interests.
+If we had direct ownership of the VIE, we would be able to exercise our rights as a shareholder to effect changes in the board of directors of the VIE, which in turn could
+implement changes, subject to any applicable fiduciary obligations, at the management and operational level. However, under the current contractual arrangements, we rely on the
+performance by the VIE and its shareholders of their obligations under the contracts to exercise control over the VIE and its subsidiaries. The shareholders of our consolidated VIE
+may not act in the best interests of our company or may not perform their obligations under these contracts. Such risks exist throughout the period in which we intend to operate
+certain portions of our business through the contractual arrangements with the VIE. If any dispute relating to these contracts remains unresolved, we would have to enforce our
+rights under these contracts through the operations of PRC law and arbitration, litigation and other legal proceedings, the outcome of which cannot be predicted with certainty. See
+“Item 3. Key Information—D. Risk Factors—Risks Related to Our Corporate Structure—Any failure by the VIE or its shareholders to perform their obligations under our
+contractual arrangements with them would have a material and adverse effect on our business.” Therefore, our contractual arrangements with the VIE may not be as effective in
+ensuring our control over the relevant portion of our business operations as direct ownership would be.
+Any failure by the VIE or its shareholders to perform their obligations under our contractual arrangements with them would have a material and adverse effect on our
+business.
+Although the shareholders of the VIE hold equity interests on record in the VIE, each such shareholder has irrevocably authorized Hangzhou Weimi to exercise his rights
+as a shareholder of the VIE pursuant to the terms of the shareholders’ voting rights proxy agreement. However, if the VIE or its shareholders fail to perform their respective
+obligations under the contractual arrangements, we may have to incur substantial costs and expend additional resources to enforce such arrangements. We may also have to rely on
+legal remedies under PRC law, including seeking specific performance or injunctive relief, and claiming damages, which may not be effective under PRC law. For example, if the
+shareholders of the VIE refuse to transfer their equity interest in the VIE to us or our designee if we exercise the purchase option pursuant to these contractual arrangements, or if
+they otherwise act in bad faith toward us, then we may have to take legal actions to compel them to perform their contractual obligations.
+All of the arrangements under our contractual arrangements are governed by PRC law and provide for the resolution of disputes through arbitration in China. Accordingly,
+these contracts would be interpreted in accordance with PRC law and any disputes would be resolved in accordance with PRC legal procedures. There are uncertainties under PRC
+laws and regulations regarding the validity of the whole or any part of our contractual arrangements with the VIE. Uncertainties in the PRC legal system could limit our ability to
+enforce these contractual arrangements. See “Item 3. Key Information—D. Risk Factors—Risks Related to Doing Business in China—The regulatory environment in China is
+complex and evolving, which could adversely affect us.” Meanwhile, there are very few precedents and little formal guidance as to how contractual arrangements in the context of
+a VIE should be interpreted or enforced under PRC law. There remain significant uncertainties regarding the ultimate outcome of such arbitration should legal action become
+necessary. In addition, under PRC law, rulings by arbitrators are final, parties cannot appeal the arbitration results in courts, and if the losing parties fail to carry out the arbitration
+awards within a prescribed time limit, the prevailing parties may only enforce the arbitration awards in PRC courts through arbitration award recognition proceedings, which would
+require additional expenses and delay. In the event we are unable to enforce these contractual arrangements, or if we suffer significant delays or other obstacles in the process of
+enforcing these contractual arrangements, we may not be able to direct the activities of the VIE and its subsidiaries, and our ability to conduct our business may be negatively
+affected.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	46/180
+=== PAGE 47 ===
+Table of Contents
+44
+The shareholders of the VIE may have potential conflicts of interest with us, which may materially and adversely affect our business and financial condition.
+Mr. Lei Chen and Mr. Jiazhen Zhao hold 86.6% and 13.4% equity interests in the VIE, respectively. They are employees of our company and have entered into a series of
+contractual arrangements with Hangzhou Weimi, pursuant to which we are able to (i) direct the activities of the VIE and its subsidiaries; (ii) receive substantially all of the
+economic benefits of the VIE and its subsidiaries; and (iii) have an exclusive option to purchase all or part of the equity interests in and assets of the VIE when and to the extent
+permitted by PRC law. We are considered the primary beneficiary of the VIE and its subsidiaries for accounting purposes and hence consolidate their financial results into our
+consolidated financial statements under U.S. GAAP. These shareholders of the VIE may have potential conflicts of interest with us. See “Item 4. Information on the Company—C.
+Organizational Structure.” These shareholders may breach, or cause the VIE to breach, or refuse to renew, the existing contractual arrangements we have with them and the VIE,
+which would have a material and adverse effect on our ability to direct the activities of the VIE and its subsidiaries and receive economic benefits from it. For example, the
+shareholders may be able to cause our arrangements with the VIE to be performed in a manner adverse to us by, among other things, failing to remit payments due under the
+contractual arrangements to us on a timely basis. We cannot assure you that when conflicts of interest arise any or all of these shareholders will act in the best interests of our
+company or such conflicts will be resolved in our favor.
+Currently, we do not have any arrangements to address potential conflicts of interest between these shareholders and our company, except that we could exercise our
+purchase option under the exclusive option arrangements with these shareholders to request them to transfer all of their equity interests in the VIE to a PRC entity or individual we
+designate, to the extent permitted by PRC law. We also rely on these shareholders to abide by the laws of the Cayman Islands, which provide that directors and officers owe a
+fiduciary duty to the company that requires them to act in good faith and in what they believe to be the best interests of the company and not to use their position for personal gains.
+The shareholders of the VIE have executed shareholders’ voting rights proxy agreement to appoint Hangzhou Weimi or a person designated by Hangzhou Weimi to vote on their
+behalf and exercise voting rights as shareholders of the VIE. If we cannot resolve any conflict of interest or dispute between us and the shareholders of the VIE, we would have to
+rely on legal proceedings, which could result in disruption of our business and subject us to substantial uncertainty as to the outcome of any such legal proceedings.
+The shareholders of the VIE may be involved in personal disputes with third parties or other incidents that may have an adverse effect on their respective equity interests
+in the VIE and the validity or enforceability of our contractual arrangements with that entity and its shareholders. For example, in the event that any of the shareholders of the VIE
+divorces his spouse, the spouse may claim that the equity interest of the VIE held by such shareholder is part of their community property and should be divided between such
+shareholder and his spouse. If such claim is supported by the court, the equity interest may be obtained by the shareholder’s spouse or another third party who is not subject to
+obligations under our contractual arrangements, which could result in a loss of our ability to direct the activities of the VIE and its subsidiaries. Similarly, if any of the equity
+interests of the VIE is inherited by a third party with whom the current contractual arrangements are not binding, we could lose our control over the VIE and its subsidiaries or have
+to maintain such control by incurring unpredictable costs, which could cause significant disruption to our business and operations and harm our financial condition and results of
+operations.
+Although under our current contractual arrangements, (i) to the extent applicable, the spouse of each of the shareholders of the VIE has executed a spousal consent letter,
+under which the spouse agrees not to raise any claim against the equity interest, and to take every action to ensure the performance of the contractual arrangements, and (ii) it is
+expressly provided that the rights and obligations under the contractual arrangements shall be equally effective and binding on the heirs and successors of the parties thereto, or that
+the VIE shall not assign or delegate its rights and obligations under the contractual arrangements to third parties without our prior consent, we cannot assure you that these
+undertakings and arrangements will be complied with or effectively enforced. In the case any of them is breached or becomes unenforceable and leads to legal proceedings, it could
+disrupt our business, distract our management’s attention and subject us to substantial uncertainties as to the outcome of any such legal proceedings.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	47/180
+=== PAGE 48 ===
+Table of Contents
+45
+Contractual arrangements in relation to the VIE may be subject to scrutiny by the PRC tax authorities and they may determine that we, the VIE or its subsidiaries owes
+additional taxes, which could negatively affect our financial condition and the value of your investment.
+Under applicable PRC laws and regulations, arrangements and transactions among related parties may be subject to audit or challenge by the PRC tax authorities. We
+could face material and adverse tax consequences if the PRC tax authorities determine that the VIE contractual arrangements were not entered into on an arm’s length basis in such
+a way as to result in an impermissible reduction in taxes under applicable PRC laws and regulations, and adjust the income of the VIE in the form of a transfer pricing adjustment.
+A transfer pricing adjustment could, among other things, result in a reduction of expense deductions recorded by the VIE for PRC tax purposes, which could in turn increase its tax
+liabilities without reducing Hangzhou Weimi’s tax expenses. In addition, the PRC tax authorities may impose late payment fees and other penalties on the VIE for the adjusted but
+unpaid taxes according to the applicable regulations. Our financial position could be materially and adversely affected if the VIE’s tax liabilities increase or if it is required to pay
+late payment fees and other penalties.
+We may lose the ability to use and enjoy assets held by the VIE that are material to the operation of certain portion of our business if the VIE goes bankrupt or become subject
+to a dissolution or liquidation proceeding.
+As part of our contractual arrangements with the VIE, the VIE and its subsidiaries hold certain assets that are material to the operation of certain portion of our business,
+including intellectual property and premise and VATS licenses. If the VIE goes bankrupt and all or part of its assets become subject to liens or rights of third-party creditors, we
+may be unable to continue some or all of our business activities, which could materially and adversely affect our business, financial condition and results of operations. Under the
+contractual arrangements, the VIE may not, in any manner, sell, transfer, mortgage or dispose of their assets or legal or beneficial interests in the business without our prior consent.
+If the VIE undergoes a voluntary or involuntary liquidation proceeding, independent third-party creditors may claim rights to some or all of these assets, thereby hindering our
+ability to operate our business, which could materially and adversely affect our business, financial condition and results of operations.
+If the chops of our PRC subsidiaries and the VIE are not kept safely, are stolen or are used by unauthorized persons or for unauthorized purposes, the corporate governance
+of these entities could be severely and adversely compromised.
+In China, a company chop or seal serves as the legal representation of the company towards third parties even when unaccompanied by a signature. Each legally registered
+company in China is required to maintain a company chop, which must be registered with the local Public Security Bureau. In addition to this mandatory company chop, companies
+may have several other chops which can be used for specific purposes. The chops of our PRC subsidiaries and the VIE are generally held securely by personnel designated or
+approved by us in accordance with our internal control procedures. To the extent those chops are not kept safely, are stolen or are used by unauthorized persons or for unauthorized
+purposes, the corporate governance of these entities could be severely and adversely compromised and those corporate entities may be bound to abide by the terms of any
+documents so chopped, even if they were chopped by an individual who lacked the requisite power and authority to do so. In addition, if the chops are misused by unauthorized
+persons, we could experience disruption to our normal business operations. We may have to take corporate or legal action, which could involve significant time and resources to
+resolve while distracting management from our operations.
+Risks Related to Our Multi-jurisdictional Operations
+Our global operations expose us to a number of risks.
+We began our business operations in multiple jurisdictions through the launch of the Temu platform in September 2022. As we continue to expand our global operations,
+we face risks associated with expanding into markets where we have limited or no experience and where we may be less well-known or have fewer local resources. We are subject
+to a variety of risks inherent in doing business on a global scale, including:
+● 	international geopolitical tensions and events;
+● 	the political, social and economic conditions of each jurisdiction where we operate;
+● 	compliance challenges due to the different laws and regulatory environments of the jurisdictions where we operate, including, but not limited to those related to trade
+protection (including import and export control, custom duties and tariffs), data privacy and protection, network security, consumer protection, product liability,
+online payments and money transmission, funds transfer, currency exchange controls, marketing and advertising, intellectual property protection, employment and
+labor, trust and safety, supply chain compliance, and competition;
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	48/180
+=== PAGE 49 ===
+Table of Contents
+46
+● 	compliance challenges under different tax regimes and policies in jurisdictions where we operate;
+● 	compliance challenges arising from conflicts in the laws, rules, regulations, policies and orders of different jurisdictions;
+● 	potential damage to our brands and reputation due to compliance with local laws, including requirements to censor content and/or requirements to provide user
+information to local authorities;
+● 	local and/or regional competition;
+● 	fluctuations in currency exchange rates;
+● 	difficulties in staffing and managing global operations;
+● 	limitations on global, regional and local fulfillment and technology infrastructure; and
+● 	higher costs of doing business globally.
+As we expand further into new and existing countries, regions and markets, these risks could intensify, and efforts we make to expand our business and operations globally
+may not be successful. Failure to successfully expand globally and manage the complexity of our global operations could materially and adversely affect our business, financial
+condition and results of operations. These risks may differ from those associated with doing business in the PRC. For a detailed discussion of the risks related to operations in the
+PRC, both generally and specifically, please refer to the risk factors set out under “Item 3. Key Information—D. Risk Factors—Risks Related to Doing Business in China.”
+Despite our global footprint, we are still in the early stages of operating the Temu platform. There can be no assurance we will be able to continue to generate revenue
+from the Temu platform. We have devoted, and will need to continue to devote, substantial managerial, financial and human resources to devise and implement monetization
+strategies and product and service offerings that are suitable for diverse global markets with different user needs, competitive landscapes and operational requirements. If we fail to
+generate revenue globally in an effective and efficient manner, our business, financial condition and results of operations may be materially and adversely affected.
+Changes in international trade and investment policies, escalations of tensions in international relations, and increased scrutiny from customs and other authorities—
+particularly with regard to China—could materially and adversely impact our business and operating results.
+There have been heightened tensions in international relations in recent years, particularly with regard to China, which has resulted in and may continue to cause changes
+in international trade policies and additional barriers to trade. Countries impose, modify, and remove tariffs and other trade restrictions in response to a diverse array of factors,
+including global and national economic and political conditions, which make it difficult to predict future developments regarding tariffs and other trade restrictions.
+Recent developments in international trade relations have led to increased tariffs on multiple product categories across several of our operating markets. Notably, in April
+2025, the U.S. government adopted a two-tier tariff structure: a universal 10% baseline tariff on all imports to the U.S. and individualized reciprocal higher tariffs on imports from
+certain countries and regions, including China, the European Union and Japan. On April 10, 2025, the U.S. government suspended reciprocal tariffs for all countries and regions,
+except China, for a period of 90 days. In April 2025, China and the European Union also announced higher tariff rates on U.S. goods entering their borders. As our business model
+involves cross-border trade, these tariff measures may increase import costs for goods sold through our platforms. Such cost increases are expected to result in reduced sales
+volumes or higher consumer prices on our platforms, which could adversely affect our competitiveness, business, financial condition or operating results. Global trade tensions
+have intensified and may escalate even further, which may affect global trade and economic conditions. It is possible that additional trade policy measures including new tariffs,
+import/export restrictions, or technology controls may be implemented. Any such developments could create additional challenges for e-commerce platforms like ours.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	49/180
+=== PAGE 50 ===
+Table of Contents
+47
+The exemption under Section 321 of the Tariff Act of 1930 exempts packages shipped to the United States under a specified de minimis monetary threshold from import
+duties and certain U.S. customs procedures as long as the prescribed requirements are met. Effective May 2, 2025, this exemption will no longer apply for imports from China and
+Hong Kong, and there have been proposals to eliminate the de minimis exemption for imports from other territories as well. Governments in other jurisdictions are also considering
+proposals to amend laws and regulations relating to customs that, if adopted, would lower duty-free thresholds or make importing goods into those jurisdictions more costly or
+complicated. For example, the European Commission has announced plans to impose new fees on online purchases imported directly to consumers. These policy changes introduce
+significant adverse impact and uncertainty for operators of e-commerce platforms like ours. The elimination of the duty-free thresholds will subject merchants operating on our
+platform who relied on such thresholds or similar exemptions to a significantly higher level of customs duties and taxes. Moreover, additional informational or other procedural
+requirements imposed by the customs authorities of the markets in which we operate may further delay shipments and increase costs. These changes may lead to higher prices for
+consumers, reduced order volumes and decreased merchant participation on our platform, any of which could materially and adversely affect our business, financial condition, and
+results of operations.
+Tense international relations have led to legal challenges in cross-border trade, such as issues relating to data arrangements and transfers in cross-border transactions, trade
+restriction or import/export control, and restrictions on public sector procurement. The increased regulatory and public attention worldwide towards international platforms reflect
+growing policy interest in strategic digital oversight, supply chain resilience and the governance of cross-border commerce. For example, cross-border data transfers has been a
+subject of ongoing scrutiny. The Privacy Shield between the U.S. and EU, which previously allowed companies to transfer personal data from the EU to the U.S. while complying
+with EU data protection requirements, was invalidated by the European Court of Justice, citing inadequate protection against U.S. surveillance laws. This has led to a period of
+uncertainty and transitional mechanisms like Standard Contractual Clauses, but questions remain regarding compliance, enforcement and the future of cross-border data flows.
+Import/export restrictions have also tightened, several governments maintain import or export control lists to restrict identified foreign persons, businesses, or organizations from
+selling or receiving certain goods. For example, the U.S. Department of Commerce’s Bureau of Industry and Security maintains a series of export control lists, most notably the
+Entity List, which restricts certain foreign persons from receiving U.S. origin goods. The Uyghur Forced Labor Prevention Act, or the UFLPA, creates a rebuttable prohibition that
+goods mined, produced, or manufactured in a certain region of China, or by entities listed on the UFLPA Entity List, are prohibited from importation into the U.S. In Europe, the
+European Commission has intensified its oversight of international platforms designated as “Very Large Online Platforms” under the Digital Services Act, including the
+identification and removal of non-compliant products and the traceability of third-party traders. We have received related inquiries from various stakeholders, such as congressional
+committees, state attorneys general and regulatory bodies. In June 2023, a select committee of the U.S. House of Representatives issued interim findings regarding practices of
+certain e-commerce platforms, including Temu, in relation to the UFLPA. In October 2024, the European Commission initiated a formal investigation into the Temu platform to
+assess potential violations of the Digital Services Act related to, among other things, the alleged sale of illegal products by merchants on Temu. Additionally, media reports have
+indicated that the U.S. government is considering adding e-commerce platforms, including Temu, to the UFLPA Entity List. We cannot predict the outcomes of these inquiries,
+discussions, plans or proceedings. Any further action could adversely affect our business. Furthermore, other businesses or individuals may choose not to use our products or
+services due to legal or policy concerns.
+In addition, laws and regulations may restrict our ability to conduct business with government entities or customers affiliated with governmental agencies. For instance,
+certain U.S. states have prohibited the use of specific applications, including Temu, on government-issued devices. We cannot guarantee that these restrictions will not expand, or
+that other authorities will not adopt similar measures, which could limit our ability to engage with a broader range of clients and partners. Beyond operational consequences,
+negative public perceptions arising from government actions could damage our reputation, harm our business, weaken our brand, and negatively impact the trading price of our
+ADSs. Any actual or perceived failure on our part to comply with the above laws or related obligations may result in substantial fines, penalties, regulatory investigations, lawsuits,
+significant remediation costs, reputational harm, or other liabilities.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	50/180
+=== PAGE 51 ===
+Table of Contents
+48
+More generally, any unfavorable future actions or escalations by countries which we operate in, such as the imposition of tariffs, quotas, embargoes, safeguards, customs
+restrictions, capital controls and other restrictions, may affect the demand for our products and services, impact the competitive position of our services, increase our and
+merchants’ costs, prevent merchants on our Temu platform from being able to sell products overseas or cause delays in the shipment and delivery of products to our buyers, any of
+which could affect our business and financial condition. In response to any such future actions or escalations, we may have to change our business model and practices, and there is
+no guarantee that we may be able to do so successfully in a timely manner or at all. Any failure to do so may materially and adversely affect our business, financial condition and
+results of operations, and could lead to the temporary suspension of our operations in certain jurisdictions. The adoption of new business models or practices may limit our ability
+to attract new merchants and consumers or maintain relationships with existing ones; cause us to incur unanticipated or significant costs, expose us to additional liabilities and other
+risks, require substantial changes in our operations and compliance regime, impair our business growth, directly reduce revenue or adversely affect our profitability. Any of these
+factors could materially and adversely affect our business prospects, financial condition, reputation, and the trading price of our listed securities.
+In addition, geopolitical tensions may intensify, and certain jurisdictions may adopt drastic measures in the future that impact our global business operations. Recent
+legislative activities and regulatory developments by major economies concerning economic and trade sanctions affecting a number of technology companies have raised concerns
+about potential future regulatory challenges or restrictions for similar companies. The potential introduction of additional or expanded restrictions by relevant jurisdictions could
+materially and adversely affect our business operations. For example, on October 28, 2024, the U.S. Department of the Treasury issued a final rule on outbound investment, or the
+“Outbound Rule. The Outbound Rule, which came into effect on January 2, 2025, imposes investment prohibition and notification requirements for certain types of outbound
+investments made by U.S. persons in certain entities associated with a country of concern (currently, the only country of concern is China) who are involved in specified activities
+in certain sensitive sectors, collectively defined as “Covered Foreign Persons.” The Outbound Rule identifies three sensitive sectors: semiconductors and microelectronics, quantum
+information technologies and artificial intelligence. If we were to be deemed a “Covered Foreign Person” under the Outbound Rule, our ability to raise capital would be
+significantly and negatively affected. Additionally, the trading price of our shares and/or the ADSs may be materially and adversely affected, and the value of our securities may
+decline significantly. There have been discussions about potential expansions to the scope of the Outbound Rule, which may further impact our business.
+Furthermore, there have been recent reports about the possibility of delisting China-associated companies from U.S. stock exchanges as part of broader trade tensions.
+These developments create uncertainty regarding our ability to maintain our Nasdaq listing. Any governmental actions or policies that adversely affect economic activity, including
+the adoption or expansion of restrictions or bans on access to apps and other platforms, cross-border data transfers, trade, investment, stock listings or capital flows, may adversely
+impact our business, operational results and financial position.
+Our business is subject to a large number of laws across many jurisdictions, many of which are evolving.
+We are subject to a variety of laws and regulation across the many jurisdictions where we operate, including without limitation those relating to international trade,
+investment restrictions, product liability, employment and labor, taxation, consumer protection, marketing and advertising, online payments and money transmission, data privacy
+and protection, intellectual property protection, trust and safety, and supply chain compliance.
+These laws and regulations can be significantly different across different jurisdictions and are continually evolving. Compliance with these laws and regulations is costly,
+requires significant management time and effort and may require changes to our business practices for local adaptation. Additionally, it is not always clear how these laws and
+regulations apply to e-commerce platforms as many of them, when enacted, did not address the unique issues that arise in the context of e-commerce platforms. In some
+jurisdictions, the authorities may seek to impose domestic laws and regulations on our global operations extraterritorially. We may also be subject to inconsistent compliance
+obligations across jurisdictions. New platform liability laws, potential amendments to existing laws, and ongoing regulatory and judicial interpretation of platform liability laws
+may impose costs, burdens and uncertainty on us and the merchants on our platforms. Our business may face additional costs and uncertainty due to new and evolving legislation
+impacting intermediary liability, as well as their ongoing interpretation by regulators and courts. This is in addition to the increased obligations on traders (sellers), particularly
+those who are manufacturers, which may further impact our costs and responsibilities when ensuring and verifying compliance on our marketplace.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	51/180
+=== PAGE 52 ===
+Table of Contents
+49
+The applicability of the Platform-to-Business Regulation in the EU, the Online Safety Act in the UK, and other upcoming regulations affecting online intermediaries may
+impose additional obligations, such as increased platform transparency, while also further limiting the scope of intermediary defenses. In combination with obligations under the
+General Product Safety Regulation (in both the EU and UK), the updated EU Product Liability Directive, the proposed UK Product Regulation and Metrology Bill and newer
+regulations for specific products, such as those related to toy safety and lithium-ion battery use in the UK, may increase our responsibilities and obligations as an intermediary in
+the European Union and the United Kingdom. Ongoing discussions on EU customs reforms may further impact our business by altering intermediary responsibilities or revising
+import threshold requirements. In addition, there have been various U.S. Congressional and U.S. state efforts to require platforms to vet and police sellers or proactively screen
+content, to regulate content moderation, or to restrict the scope of the intermediary liability protections available to online platforms for third-party user content, such as the
+proposed SHOP SAFE Act. The scope of platform liability may also be affected by judicial rulings as issues of platform liability are litigated in the courts.
+Additionally, regulations such as the GDPR and the European Accessibility Act continue to apply directly to our operations, requiring sustained compliance efforts. Our
+classification as a Very Large Online Platform under the EU Digital Services Act, as well as our categorization under the EU Digital Markets Act and UK Digital Markets,
+Competition and Consumers Act 2024, could add to our obligations and existing compliance requirements, such as those under the Treaty on the Functioning of the European
+Union. While regulations addressing sustainability and product standards, including the Cyber Resilience Act, the EU Deforestation Regulation and various rules on waste
+management and eco-design are primarily applicable to manufacturers and traders (sellers), such regulations may also create additional obligations for us in terms of compliance
+verification when acting as an intermediary. To comply with new platform liability laws, we could incur significant costs implementing any required changes, investigating and
+defending claims and, if we are found liable for any violations of such laws, significant damages. In addition, if legislation or regulatory inquiries, even if focused on other entities,
+require us to expend significant resources in response or result in the imposition of new obligations, our business and results of operations could be adversely affected.
+We strive to comply with all laws and regulations that are applicable to our operations around the world. Despite our efforts, we may not have fully complied in the past,
+and may not be able to fully or timely comply in the future, with all applicable laws and regulations, particularly where the regulatory regimes have not been broadly applied to e-
+commerce platforms. We may also be subject to conflicting laws, regulations, rules and orders, where compliance with those of one jurisdiction could result in violation of those of
+another jurisdiction. Relatedly, in the ordinary course of our business and in light of the scale of our global operations, we are, and will continue to be, regularly subject to formal
+and informal reviews, queries, investigations, proceedings or other types of administrative actions by governmental and regulatory authorities in the jurisdictions in which we
+operate under existing laws, regulations, or interpretations or pursuing new and novel approaches to regulate our operations. The number and scale of these proceedings have
+increased, and will likely continue to increase, as our business has expanded in scope and geographic reach, and as our platforms become more complex, available to, and used by
+more people, and as governments and regulatory authorities seek to regulate us on a pre-emptive basis. Unfavorable regulations, laws, decisions, or interpretations by government
+or regulatory authorities applying those laws and regulations, or inquiries, investigations, or enforcement actions threatened or initiated by them could expose us to unanticipated
+civil and criminal liability or penalties (including substantial monetary fines); subject us to sanctions; harm our brands and reputation; increase our cost of doing business; require
+us to change the way we operate in a way adverse to our business, including by discontinuing certain services or restricting our operations in one or more jurisdictions; adversely
+affect our ability to attract merchants and buyers; impede our growth; or otherwise have a material effect on our business. The media, political, and regulatory scrutiny we face,
+which may continue to increase, amplifies these risks. All of these could materially and adversely affect our business, prospects, financial condition, reputation, and the trading
+price of our listed securities.
+The EU Digital Services Act, or the DSA, came into force in November 2022 and became fully applicable in February 2024. In May 2024, the European Commission
+designated the Temu platform as a Very Large Online Platform under the Digital Services Act. The Digital Services Act introduces heightened regulatory obligations for Very Large
+Online Platforms, including requirements to assess and mitigate systemic risks arising from their services, such as the listing and sale of counterfeit goods, unsafe or illegal
+products, and items that infringe intellectual property rights. Compliance with these obligations may increase our operational costs. Subsequently, in October 2024, the European
+Commission initiated a formal investigation into the Temu platform to assess potential violations of the Digital Services Act related to the alleged sale of illegal products by
+merchants on Temu, the design of the Temu user interface and Temu’s recommendation systems. We have responded to the European Commission. As of the date of this annual
+report, this investigation remains ongoing.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	52/180
+=== PAGE 53 ===
+Table of Contents
+50
+Certain jurisdictions also require local registration for specific activities, which could lead to additional costs or operational impacts. In December 2024, Vietnamese
+authorities temporarily suspended the operations of several e-commerce platforms, including the Temu platform, in Vietnam, pending the completion of their e-commerce service
+registration with the relevant authorities. Similarly, in March 2025, Uzbekistani authorities temporarily suspended the Temu platform in Uzbekistan due to matters relating to tax
+compliance and local entity registration. As of the date of this annual report, our operations of the Temu platform in Vietnam and Uzbekistan have not resumed.
+We may have to change our business practices, often within stringent or relatively short timeframes, in response to changes in laws and policies. We may be unable to
+modify our business practices, in a timely manner, or at all, to adequately address these changes. This may materially and adversely affect our business, financial condition and
+results of operations, and could lead to temporary suspension of operations in certain jurisdictions. Even if we successfully adapt our practices in response to changes, the required
+operational changes may prove unfavorable to our business. For example, such changes may limit our ability to attract new merchants and consumers or maintain relationships with
+existing ones, cause us to incur unanticipated or significant costs, expose us to additional liabilities and other risks, require substantial changes in our operations and compliance
+regime, impair our business growth, directly reduce revenue or adversely affect our profitability. We may also incur significant additional compliance costs. Any of these factors
+could materially and adversely affect our business, prospects, financial condition, reputation and the trading price of our listed securities.
+Additionally, if the third-party merchants that sell merchandise on our platforms or the third-party vendors that provide services to us violate applicable laws or
+regulations, those violations could also result in liabilities for us and harm our brands, reputation and business. For example, in June 2022, the Uyghur Forced Labor Prevention
+Act, or the UFLPA, became effective in the U.S., establishing a rebuttable presumption that goods mined, produced, or manufactured in a certain region in China or by an entity on
+the UFLPA Entity List are prohibited from importation into the U.S. We require merchants on the Temu platform to comply with our third-party code of conduct, which strictly
+prohibits the use of forced, penal or child labor. In addition, we establish policies and procedures to ensure that no seller on the Temu platform is on the UFLPA Entity List, and use
+technology to identify products that are at higher risk of non-compliance. Any third-party violations of applicable laws or our policies may subject us to negative publicity,
+investigations, fines, fees, settlements or other costs and liabilities as a result of the enforcement of laws, regulations, sanctions, embargoes, export controls programs or other
+restrictions. Our ability to rely on insurance, contracts, indemnification and other remedies to limit these liabilities may be insufficient or unavailable in some cases. Furthermore,
+the circumstances in which we may be held liable for the acts, omissions, or responsibilities of our merchants or other third parties are uncertain, complex, and evolving. Upcoming
+and proposed regulations may require platforms like ours to comply with additional obligations, and the resulting compliance costs and potential liability risk could negatively
+impact our business.
+Fluctuations in exchange rates could have a material and adverse effect on our results of operations and the value of your investment.
+The conversion of Renminbi into other currencies, including U.S. dollars, is based on rates set by the People’s Bank of China. The Renminbi has fluctuated against the
+U.S. dollar, at times significantly and unpredictably. The value of Renminbi against the U.S. dollar is affected by changes in the political and economic conditions of the PRC and
+the U.S., and by the foreign exchange policies of the PRC and the U.S., among other things. We cannot assure you that the Renminbi will not appreciate or depreciate significantly
+in value against the U.S. dollar in the future. It is difficult to predict how market forces or PRC or U.S. government policy may impact the exchange rate between the Renminbi and
+the U.S. dollar in the future.
+Any significant appreciation or depreciation of Renminbi may materially and adversely affect our revenues, earnings and financial position, and the value of, and any
+dividends payable on, our ADSs in U.S. dollars. For example, to the extent that we need to convert U.S. dollars we received from our initial public offering, follow-on offerings or
+convertible senior notes offerings into Renminbi for our operations in the PRC, appreciation of the Renminbi against the U.S. dollar would have an adverse effect on the Renminbi
+amount we would receive from the conversion. Conversely, if we decide to convert our Renminbi into U.S. dollars for the purpose of making payments for dividends on our
+ordinary shares or ADSs, payments when due on the 2025 Notes, or for other business purposes, appreciation of the U.S. dollar against the Renminbi would have a negative effect
+on the U.S. dollar amount available to us. In addition, certain of our businesses are denominated in local currencies. Fluctuations in the exchange rates of these currencies against
+our reporting currency Renminbi may have a material adverse effect on our financial condition and results of operations.
+We generally do not use hedging to reduce our exposure to exchange rate fluctuations. As of December 31, 2024, we had not entered into any hedging transactions in an
+effort to reduce our exposure to foreign currency exchange risk. While we may decide to enter into hedging transactions in the future, the availability and effectiveness of these
+hedges may be limited and we may not be able to adequately hedge our exposure or at all. In addition, our currency exchange losses may be magnified by PRC exchange control
+regulations that restrict our ability to convert Renminbi into other currencies. As a result, fluctuations in exchange rates may have a material adverse effect on your investment.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	53/180
+=== PAGE 54 ===
+Table of Contents
+51
+Any factors that reduce cross-border e-commerce or make such trade activities more difficult could harm our business.
+The shipping and handling of goods across national borders is often expensive and complicated in the context of cross-border e-commerce. Customs and duty procedures
+and reviews, including duty-free thresholds in various key markets, the interaction of national postal systems, and security related governmental processes at international borders,
+may increase costs, discourage cross-border purchases, delay transit, and create shipping uncertainties. Any factors that increase the costs of cross-border e-commerce or restrict,
+delay, or make cross-border e-commerce more difficult or impractical would lower our revenue and profits and could harm our business.
+Risks Related to Doing Business in China
+Changes in China’s economic, political or social conditions or government policies could have a material adverse effect on our business and operations.
+A significant portion of our assets and operations is located in China. Accordingly, our business, financial condition, results of operations and prospects may be influenced
+to a significant degree by political, economic and social conditions in China generally. The Chinese economy differs from the economies of most developed countries in certain
+respects, including the level of government involvement, level of development, growth rate, control of currency exchange and allocation of resources. Although the Chinese
+government has implemented measures emphasizing the utilization of market forces for economic reform, the reduction of state ownership of productive assets, and the
+establishment of improved corporate governance in business enterprises, a substantial portion of productive assets in China is still owned by the government. In addition, the
+Chinese government continues to play a significant role in regulating industry development by imposing industrial policies.
+The Chinese government also influences and drives China’s economic growth by allocating resources, controlling payment of obligations denominated in currencies other
+than Renminbi, setting monetary policy, and providing preferential treatment to particular industries or companies.
+While the Chinese economy has experienced significant growth over the past decades, growth has been uneven, both geographically and among various sectors of the
+economy, and the rate of growth has been slowing since 2010. According to the National Bureau of Statistics of China, China’s real GDP growth rate was 3.0%, 5.2% and 5.0% in
+2022, 2023 and 2024, respectively. There have also been concerns about geopolitical conditions in certain regions or around the world, which may result in or intensify potential
+conflicts in relation to territorial, regional security and trade disputes. Changes in economic conditions in China, in the policies of the Chinese government or in the laws and
+regulations in China may have a material effect on the overall economic growth of China, which could adversely affect our business and operating results, lead to reduction in
+demand for our services and adversely affect our competitive position. Any disruptions or continuing or worsening slowdown could significantly reduce commerce activities in
+China, which could lead to significant reduction in merchants’ demand for and spending on the various services we offer. An economic downturn, whether actual or perceived, a
+further decrease in economic growth rates or an otherwise uncertain economic outlook in China could have a material adverse effect on business and consumer spending and, as a
+result, adversely affect our business, financial condition and results of operations. The Chinese government has implemented various measures to encourage economic growth and
+guide the allocation of resources. Some of these measures may benefit the overall Chinese economy, but may have a negative effect on us. For example, our financial condition and
+results of operations may be adversely affected by government control over capital investments or changes in tax regulations.
+In addition, because we hold a significant amount of cash and cash equivalents and short-term investments, if financial institutions and issuers of financial instruments that
+we hold become insolvent or if the market for these financial instruments becomes illiquid as a result of a severe economic downturn, our business and financial condition could be
+materially and adversely affected.
+The regulatory environment in China is complex and evolving, which could adversely affect us.
+We conduct our business in China primarily through our PRC subsidiaries, the VIE and its subsidiaries. Our operations in China are governed by PRC laws and
+regulations. Our PRC subsidiaries are subject to laws and regulations applicable to foreign investment in China. The PRC legal system is a civil law system based on written
+statutes. Unlike the common law system, prior court decisions under a civil law system may be cited for reference but have limited precedential value. In addition, any new or
+changes in PRC laws and regulations related to foreign investment in China could affect the business environment and our ability to operate our business in China.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	54/180
+=== PAGE 55 ===
+Table of Contents
+52
+From time to time, we may have to resort to administrative and court proceedings to enforce our legal rights. Any administrative and court proceedings in China may be
+protracted, resulting in substantial costs and diversion of resources and management’s attention. Since PRC administrative and judicial authorities have significant discretion in
+interpreting and implementing statutory provisions and contractual terms, it may be difficult to evaluate the outcome of administrative and court proceedings and the level of legal
+protection we enjoy. These uncertainties may impede our ability to enforce the contracts we have entered into and could materially and adversely affect our business and results of
+operations.
+Furthermore, the PRC legal system is based in part on government policies and internal rules, some of which may have retroactive effect. As a result, we may not be aware
+of our violation of any of these policies and rules until sometime after the violation. Such unpredictability could adversely affect our business and impede our ability to continue
+our operations.
+We may be adversely affected by the complexity, uncertainties and changes in the PRC’s regulation of internet-related businesses and companies, and any lack of requisite
+approvals, licenses or permits applicable to our business may have a material adverse effect on our business and results of operations.
+The PRC government regulates many aspects of the internet industry, including foreign ownership of, and the licensing and permit requirements pertaining to, companies
+in the internet industry. These internet-related laws and regulations are relatively new and evolving. As a result, in certain circumstances it may be difficult to determine what
+actions or omissions may violate applicable laws and regulations.
+We only have contractual control over the Pinduoduo platform. We do not directly own the Pinduoduo platform due to the restrictions on foreign investment in businesses
+providing value-added telecommunications services in China, including e-commerce services and internet content-related services. This may significantly disrupt our business,
+subject us to sanctions, compromise enforceability of related contractual arrangements, or have other harmful effects on us.
+The evolving PRC regulatory system for the internet industry may lead to the establishment of new regulatory agencies. For example, in May 2011, the State Council
+announced the establishment of the State Internet Information Office (with the involvement of the State Council Information Office, the MIIT and the Ministry of Public Security).
+The primary role of the State Internet Information Office is to facilitate the policy-making and legislative development in this field, to direct and coordinate with the relevant
+departments in connection with online content administration and to deal with cross-ministry regulatory matters in relation to the internet industry.
+The Circular on Strengthening the Administration of Foreign Investment in and Operation of Value-added Telecommunications Business, issued by the MIIT in July 2006,
+prohibits PRC telecommunications service providers from leasing, transferring or selling VATS Licenses to any foreign investor in any form, or providing any resources, sites or
+facilities to any foreign investor for their illegal operation of a telecommunications business in China. According to this circular, either the holder of a value-added
+telecommunications services operation permit or its shareholders must directly own the domain names and trademarks used by such license holders in their provision of value-
+added telecommunications services. The circular also requires each license holder to have the necessary facilities, including servers, for its approved business operations and to
+maintain such facilities in the regions covered by its license. Shanghai Xunmeng owns the relevant domain names and trademarks in connection with the Pinduoduo platform and
+has the necessary personnel to operate the Pinduoduo platform.
+The landscape of PRC laws, regulations and policies relating to the internet industry is complex and developing. There are uncertainties regarding the interpretation and
+enforcement of PRC laws, rules, and regulations. Existing laws, regulations and policies are relatively new and have been applied and interpreted for only a short period of time.
+New laws, regulations or policies may also be adopted in the future or evolve quickly with little advance notice. Determining the legality of existing and future foreign investments
+in, and the businesses and activities of, internet businesses in China, including the Pinduoduo platform, is therefore a complex and evolving process. We cannot assure you that the
+Pinduoduo platform has obtained all the permits or licenses required for conducting its business or will be able to maintain its existing licenses or obtain new ones. If the PRC
+government determines that the Pinduoduo platform was operating without the proper approvals, licenses or permits or promulgates new laws and regulations that require
+additional approvals or licenses or imposes additional restrictions on any part of the operations of the Pinduoduo platform, the PRC government has the power to, among other
+things, levy fines, confiscate income, revoke business licenses, and require the Pinduoduo platform to discontinue the relevant part of its business or impose restrictions on the
+affected portion of the Pinduoduo platform. Any of these actions by the PRC government may have a material adverse effect on our business and results of operations.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	55/180
+=== PAGE 56 ===
+Table of Contents
+53
+The PRC government’s significant oversight and discretion over our business operations could result in a material change in our operations and the value of our ADSs.
+Our operations in China are governed by PRC laws and regulations. The PRC government has significant oversight and discretion over the conduct of our business. The
+PRC government has released regulations and policies that have impacted various industries in general and specific operators within such industries, and may in the future release
+new regulations or policies that could intervene in or influence our operations or the industry sectors in which we operate. The PRC government may also require us to obtain new
+permits or approvals to continue our operations. If we fail to comply with these regulations, policies or requirements, the enforcement actions taken by the PRC government may
+intervene or influence our operations at any time and it could result in a material adverse change in our operations and the value of our ADSs. In addition, the PRC government has
+indicated an intent to exert more oversight and control over offerings conducted outside of mainland China and foreign investment in mainland China-based companies. Any such
+actions could significantly limit or completely hinder our ability to offer or continue to offer our ADSs to investors and cause the value of our ADSs to significantly decline or
+become worthless. Therefore, investors of our company and our business face uncertainty from potential actions taken by regulators that may affect our business and the value of
+our ADSs.
+Discontinuation of any preferential tax treatments or imposition of any additional taxes could adversely affect our financial condition and results of operations.
+Each of Shanghai Xunmeng and Walnut Shanghai has been recognized as a “high and new technology enterprise” and is eligible for a preferential corporate income tax
+rate of 15% until 2026. Shenzhen Qianhai Xinzhijiang Information Technology Co., Ltd., one of our PRC subsidiaries in Qianhai District, Shenzhen, Guangdong Province, is also
+eligible for a preferential corporate income tax rate of 15% until 2025. These preferential corporate income tax treatments are subject to the discretion of the governmental
+authorities. The discontinuation of any preferential tax treatments or the imposition of any additional taxes could adversely affect our financial condition and results of operations.
+You may experience difficulties in effecting service of legal process, enforcing judgments or bringing actions in China against us or our management named in the annual
+report based on non-PRC laws.
+We are an exempted company incorporated under the laws of the Cayman Islands. Through our PRC subsidiaries, the VIE, and the VIE’s subsidiaries, we conduct a
+significant portion of our operations in China and a significant portion of our assets are located in China. It may be difficult for you to effect service of process upon us or our
+directors and officers residing outside the United States. It may also be difficult for you to enforce in U.S. courts judgments obtained in U.S. courts based on the civil liability
+provisions of the U.S. federal securities laws against us and our officers and directors as most of our current directors and officers are nationals and residents of countries other than
+the United States and a significant portion of the assets of these persons may be located outside the United States. In addition, there is uncertainty as to whether the courts of the
+Cayman Islands or the PRC would recognize or enforce judgments of U.S. courts against us or such persons predicated upon the civil liability provisions of the securities laws of
+the United States or any state.
+The recognition and enforcement of non-PRC judgments are provided for under the PRC Civil Procedures Law. PRC courts may recognize and enforce non-PRC
+judgments in accordance with the requirements of the PRC Civil Procedures Law based either on treaties between China and the country where the judgment is made or on
+principles of reciprocity between jurisdictions. China does not have any treaties or other forms of written arrangement with the United States that provide for the reciprocal
+recognition and enforcement of foreign judgments. In addition, according to the PRC Civil Procedures Law, the PRC courts will not enforce a non-PRC judgment against us or our
+directors and officers if they decide that the judgment violates the basic principles of PRC laws or national sovereignty, security or public interest. As a result, it is uncertain
+whether and on what basis a PRC court would enforce a judgment rendered by a court in the United States.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	56/180
+=== PAGE 57 ===
+Table of Contents
+54
+We may rely on distributions and advances paid by our mainland China subsidiaries to fund any cash and financing requirements we may have, and any limitation on the
+ability of our mainland China subsidiaries to make payments to us could have a material and adverse effect on our ability to conduct our business.
+We are a Cayman Islands holding company and we may rely on distributions and advances from our mainland China subsidiaries, as well as service fees paid by the VIE
+and its subsidiaries pursuant to our contractual arrangements with them, to meet our cash requirements, including the funds necessary to pay dividends and other cash distributions
+to our shareholders to the extent we elect to make such distributions. If any of our mainland China subsidiaries incur debt on its own behalf, the instruments governing the debt may
+restrict its ability to pay dividends or make other distributions to us. Under PRC laws and regulations, our mainland China subsidiaries may pay dividends only out of its respective
+accumulated profits as determined in accordance with PRC accounting standards and regulations. In addition, a mainland China company is required to set aside at least 10% of its
+after-tax profits each year, if any, to fund a certain statutory reserve fund, until the aggregate amount of such fund reaches 50% of its registered capital. At its discretion, a mainland
+China company may allocate a portion of its after-tax profits based on PRC accounting standards to a staff welfare and bonus fund. These reserve funds and staff welfare and bonus
+funds cannot be distributed to us as dividends.
+Our mainland China subsidiaries generate primarily all of their revenue in Renminbi, which is not freely convertible into other currencies. As a result, any restrictions on
+currency exchange may limit the ability of our mainland China subsidiaries to use their Renminbi-denominated revenues to pay dividends to us.
+Additional regulatory requirements or a more substantial vetting process may be adopted by SAFE for cross-border transactions falling under both current accounts and
+capital accounts. Any limitation on the ability of our mainland China subsidiaries to pay dividends or make other kinds of payments to us, or on the ability of the VIE and its
+subsidiaries to pay service fees to us, could materially and adversely limit our ability to grow, make investments or acquisitions that could be beneficial to our business, pay
+dividends, or otherwise fund and conduct our business.
+In addition, the Enterprise Income Tax Law and its implementation rules provide that a withholding tax rate of up to 10% will be applicable to dividends payable by
+mainland China companies to non-resident enterprises unless otherwise exempted or reduced according to treaties or arrangements between the PRC central government and
+governments of other countries or regions where the non-resident enterprises are incorporated.
+PRC regulations on loans to and direct investment in mainland China entities may delay or prevent us from using the proceeds of any financing conducted outside of
+mainland China to make loans or additional capital contributions to our mainland China subsidiaries, which could materially and adversely affect our liquidity and our ability
+to fund and expand our business.
+We are a Cayman Islands holding company, and a significant portion of our holdings conduct operations in China. We may make loans to our mainland China subsidiaries,
+the VIE and its subsidiaries, but these loans are subject to limits in size and may need to be approved by or registered with the governmental authorities. Besides loans, we may also
+make additional capital contributions to our mainland China subsidiaries. Any loans to our PRC wholly foreign owned enterprises are subject to foreign exchange loan registrations.
+In addition, a PRC foreign-invested enterprise must use its capital for its own use in furtherance of bona fide purposes within its business scope. The capital of a PRC foreign-
+invested enterprise may not be used, whether directly or indirectly, (i) to make payments for purposes beyond the business scope of the enterprise or which are otherwise prohibited
+by the law; (ii) for investments in securities or any other instruments other than banks’ principal-secured products unless otherwise specifically permitted by law; (iii) to grant loans
+to non-affiliated enterprises, except where it is expressly permitted in the enterprise’s business license; and (iv) to pay for expenses related to the purchase of real estate that is not
+for self-use, unless the enterprise is a PRC foreign-invested real estate enterprise.
+In light of the various requirements imposed by PRC regulations on loans to and direct investment in mainland China entities, we cannot assure you that we will be able to
+complete the necessary government registrations or obtain the necessary government approvals or filings on a timely basis, if at all, with respect to future loans we make to our
+mainland China subsidiaries or the VIE or with respect to future capital contributions we make to our mainland China subsidiaries. If we fail to complete such registrations or
+obtain such approvals, our ability to use the proceeds from financings conducted outside of mainland China and to capitalize or otherwise fund our mainland China operations may
+be negatively affected, which could materially and adversely affect our liquidity and our ability to fund and expand our business.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	57/180
+=== PAGE 58 ===
+Table of Contents
+55
+Governmental control of currency conversion may limit our ability to utilize our revenues effectively and affect the value of your investment.
+The PRC government imposes regulatory requirements on the convertibility of the Renminbi into other currencies and, in certain cases, the remittance of currency out of
+mainland China. To the extent cash in our business is in mainland China, such cash may not be available to fund operations or for other use outside of mainland China due to
+restrictions and limitations imposed by the governmental authorities on currency conversion, cross-border transactions and cross-border capital flows.
+We receive a significant portion of our revenues in Renminbi. Under our current corporate structure, our Cayman Islands holding company may rely on distributions and
+advances from our mainland China subsidiaries, as well as service fees from the VIE and its subsidiaries, to fund our cash and financing requirements. Under existing PRC foreign
+exchange regulations, payments of current account items, including profit distributions, interest payments and trade and service-related foreign exchange transactions, can be made
+in currencies other than Renminbi without prior approval of SAFE by complying with certain procedural requirements. Specifically, under the existing exchange restrictions,
+without prior approval of SAFE, cash generated from the operations of our subsidiaries in mainland China may be used to pay dividends to entities outside of mainland China,
+including our Cayman Islands holding company. However, approval from or registration with appropriate government authorities is required where Renminbi is to be converted
+into other currencies and remitted out of mainland China to pay capital expenses such as the repayment of loans denominated in currencies other than Renminbi. As a result, we
+need to obtain SAFE approval to use cash generated from the operations of our mainland China subsidiaries, the VIE and its subsidiaries to pay off any foreign currency debt that
+our mainland China subsidiaries, the VIE or its subsidiaries may owe to entities outside of mainland China, or to make other capital expenditure payments outside of mainland
+China in a currency other than Renminbi.
+The PRC government may impose more restrictive foreign exchange policies and step up scrutiny of major cross-border capital movements. If the foreign exchange
+control system prevents us from satisfying our multi-currency demands, we may not be able to utilize cash held in mainland China to fund any cash or financing requirements we
+may have outside of mainland China or pay dividends to our shareholders, including holders of our ADSs.
+Certain PRC regulations may make it more difficult for us to pursue growth through acquisitions.
+The Regulations on Mergers and Acquisitions of Domestic Enterprises by Foreign Investors, or the M&A Rules, established additional procedures and requirements that
+could make merger and acquisition activities more time-consuming and complex. The M&A Rules require, among other things, that the Ministry of Commerce be notified in
+advance of any change-of-control transaction in which an investor based outside of mainland China acquires control of a mainland China enterprise and involves any of the
+following circumstances: (i) an important industry is concerned, (ii) the transaction involves factors that impact or may impact national economic security, or (iii) the transaction
+will lead to a change in control of an enterprise that holds a famous trademark or a PRC time-honored brand. The M&A Rules also require that, in accordance with the Anti-
+monopoly Law promulgated by the Standing Committee of the National People’s Congress, which was most recently amended in 2022, any merger and acquisitions of PRC
+enterprises which are deemed concentrations and involve parties with specified turnover thresholds must be cleared by the Ministry of Commerce before they can be completed. In
+addition, the PRC national security review rules that became effective in September 2011 require acquisitions by non-mainland China investors of companies engaged in military
+related or certain other industries that are crucial to Chinese national security be subject to security review before consummation of any such acquisition. We may pursue potential
+strategic acquisitions that are complementary to our business and operations. Complying with the requirements of these regulations to complete such transactions could be time-
+consuming, and any required approval processes, including obtaining approval or clearance from the Ministry of Commerce, may delay or inhibit our ability to complete such
+transactions, which could affect our ability to expand our business or maintain our market share.
+We are subject to anti-monopoly laws and regulations with respect to investments in or by us. For example, our operations in the PRC are subject to the PRC Anti-
+monopoly Law, pursuant to which companies conducting certain investments and acquisitions relating to businesses in China must file a notification with the PRC regulator in
+advance. Furthermore, in February 2021, the Anti-monopoly Committee of the State Council published the Anti-monopoly Guidelines for the Platform Economy Sector, which
+provide that concentrations involving companies with VIE structure fall within the scope of the SAMR’s merger control review if certain reporting thresholds are met. Any failure
+or perceived failure to comply with the anti-monopoly laws and guidelines relating to investments in or by us may result in governmental investigations or enforcement actions,
+litigations or claims against us and could have an adverse effect on our business, financial condition and results of operations.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	58/180
+=== PAGE 59 ===
+Table of Contents
+56
+PRC regulations relating to overseas investment activities by mainland China residents may limit our subsidiaries’ ability to change their registered capital or distribute profits
+to us or otherwise expose us or our mainland China resident beneficial owners to liability and penalties under PRC laws.
+In July 2014, SAFE promulgated the Circular on Relevant Issues Concerning Foreign Exchange Control on Domestic Residents’ Overseas Investment and Financing and
+Roundtrip Investment Through Special Purpose Vehicles, or SAFE Circular 37. SAFE Circular 37 requires mainland China residents (including mainland China individuals and
+corporate entities, as well as individuals that are deemed to be mainland China residents for foreign exchange administration purposes) to register with SAFE or its local branches
+in connection with their direct or indirect overseas investment activities. SAFE Circular 37 further requires registrants to amend their SAFE registrations if such special purpose
+vehicle experiences material changes, such as a (i) change in name, (ii) change in the composition of its mainland China shareholders, (iii) increase or decrease in capital
+contributions, (iv) share transfer or exchange, or (v) merger or division. SAFE Circular 37 is applicable to our shareholders who are mainland China residents and may be
+applicable to any acquisitions that we make outside of mainland China in the future.
+If our shareholders who are mainland China residents fail to make the required registration or to update the previously filed registration, our mainland China subsidiaries
+may be prohibited from distributing their profits or the proceeds from any capital reduction, share transfer or liquidation to us, and we may also be prohibited from making
+additional capital contributions into our mainland China subsidiaries. Moreover, pursuant to the Notice on Further Simplifying and Improving Foreign Exchange Administration
+Policy on Direct Investment, applications for foreign exchange registration of inbound foreign direct investments and outbound overseas direct investments, including those
+required under SAFE Circular 37, will be filed with qualified banks instead of SAFE. The qualified banks will directly examine the applications and accept registrations under the
+supervision of SAFE.
+All of our shareholders who we know to be subject to the SAFE regulations have completed the initial registrations with the local SAFE branch or qualified banks as
+required by SAFE Circular 37. However, we may not be informed of the identities of all mainland China residents holding direct or indirect interest in our company, and we cannot
+provide any assurance that they will comply with our request to make the necessary registrations or otherwise comply with the requirements of SAFE Circular 37 or other related
+rules. The failure or inability of any shareholder to comply with the registration procedures set forth in these regulations may subject us to fines and legal sanctions, such as
+restrictions on our cross-border investment activities, as well as restrictions on the ability of our mainland China subsidiaries to distribute dividends, or the proceeds from any
+reduction in capital, share transfer or liquidation, to us. Moreover, any failure to comply with the various foreign exchange registration requirements described above could result in
+liability under PRC law for circumventing applicable foreign exchange restrictions. As a result, our business operations and ability to distribute profits to you could be materially
+and adversely affected.
+Any failure to comply with PRC regulations regarding the registration requirements for employee stock incentive plans may subject the PRC plan participants or us to fines
+and other legal or administrative sanctions.
+In February 2012, SAFE promulgated the Notices on Issues Concerning the Foreign Exchange Administration for Domestic Individuals Participating in Stock Incentive
+Plan of Overseas Publicly Listed Company, replacing earlier rules promulgated in 2007. Pursuant to these rules, PRC citizens, as well as non-PRC citizens who resided in mainland
+China for a continuous period of not less than one year, who participate in any stock incentive plan of a company listed outside of mainland China, subject to a few exceptions, are
+required to register with SAFE through a qualified agent in mainland China, which could be the mainland China subsidiaries of such listed company, and complete certain other
+procedures. In addition, an entrusted institution must be retained to handle matters in connection with the exercise or sale of stock options and the purchase or sale of shares and
+interests. We and our executive officers and other employees who are either PRC citizens or non-PRC citizens who have resided in mainland China for a continuous period of not
+less than one year, and who have been granted options are subject to these regulations as our company is listed on the Nasdaq. Failure to complete SAFE registrations may subject
+them to fines of up to RMB300,000 for entities and up to RMB50,000 for individuals, and legal sanctions and may also limit our ability to contribute additional capital into our
+mainland China subsidiaries and limit certain of our mainland China subsidiaries’ ability to distribute dividends to us. We also face regulatory requirements that could restrict our
+ability to adopt additional incentive plans for our directors, executive officers and employees under PRC law. See “Item 4. Information on the Company—B. Business Overview—
+Regulations in the PRC—Regulations Relating to Foreign Exchange—Regulations on Stock Incentive Plans.”
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	59/180
+=== PAGE 60 ===
+Table of Contents
+57
+In addition, the State Administration of Taxation has issued certain circulars concerning employee share options and restricted shares. Under these circulars, our employees
+working in mainland China who exercise share options or are granted restricted shares will be subject to PRC individual income tax. Our mainland China subsidiaries have
+obligations to file documents related to employee share options or restricted shares with the tax authorities and to withhold individual income taxes of those employees who
+exercise their share options. If our employees fail to pay or we fail to withhold their income taxes according to the relevant laws and regulations, we may face sanctions imposed by
+the tax authorities or other mainland China government authorities. See “Item 4. Information on the Company—B. Business Overview—Regulations in the PRC—Regulations
+Relating to Foreign Exchange—Regulations on Stock Incentive Plans.”
+Our use of some leased properties could be challenged by third parties or government authorities, which may cause interruptions to our business operations.
+Certain of our leasehold interests in leased properties in China have not been registered with the PRC government authorities as required by PRC law, which may expose
+us to potential fines if we fail to make the required registrations after receiving notice from the PRC government authorities. In the case of failure to register or file a lease in China,
+the parties to the unregistered lease may be ordered to make rectifications (which would involve registering such lease with the relevant PRC authority) before being subject to
+penalties. The penalty ranges from RMB1,000 to RMB10,000 for each unregistered lease, at the discretion of the relevant PRC authority. The law is not clear as to which of the
+parties, the lessor or the lessee, is liable for the failure to register the lease. Although we have proactively requested that the applicable lessors complete or cooperate with us to
+complete the registration in a timely manner, we are unable to control whether and when such lessors will do so. In the event that a fine or a portion thereof is imposed on the
+lessee, and if we are unable to recover from the lessor any fine we pay, we will bear the cost of the fine. Moreover, certain lessors have not provided us with valid ownership
+certificates or authorization of sublease for our leased properties in China. As a result, there is a risk that these lessors may not have the right to lease such properties to us, in which
+case the lease agreements may be deemed invalid or we may face challenges from the property owners or other third parties regarding our right to occupy the premises. We are not
+aware of any actions, claims or investigations being initiated by third parties or competent governmental authorities with respect to the defects in our leased real properties.
+However, if we are unable to continue our operations on the current premises and cannot find a suitable replacement in a timely manner, our business, results of operations and
+financial condition could be materially and adversely affected.
+If we are classified as a mainland China resident enterprise for PRC income tax purposes, such classification could result in unfavorable tax consequences to us and our non-
+mainland China shareholders or ADS holders.
+Under the PRC Enterprise Income Tax Law and its implementation rules, an enterprise established outside of mainland China with a “de facto management body” within
+mainland China is considered a “resident enterprise” and will be subject to the enterprise income tax on its global income at the rate of 25%. The implementation rules define the
+term “de facto management body” as the body that exercises full and substantial control and overall management over the business, productions, personnel, accounts and properties
+of an enterprise. In 2009, the State Administration of Taxation issued a circular, known as SAT Circular 82, which provides certain specific criteria for determining whether the “de
+facto management body” of a mainland China-controlled enterprise is located in mainland China. Although this circular only applies to enterprises incorporated outside of mainland
+China that are controlled by mainland China enterprises or enterprise groups, not those controlled by individuals, the criteria set forth in the circular may reflect the State
+Administration of Taxation’s general position on how the “de facto management body” test should be applied in determining the tax resident status of all non-mainland China
+enterprises. According to SAT Circular 82, an enterprise incorporated outside of mainland China that is controlled by a mainland China enterprise or enterprise group will be
+regarded as a tax resident of mainland China by virtue of having its “de facto management body” in mainland China and will be subject to PRC enterprise income tax on its global
+income only if all of the following conditions are met: (i) the primary location of the day-to-day operational management is in mainland China; (ii) decisions relating to the
+enterprise’s financial and human resource matters are made or are subject to approval by organizations or personnel in mainland China; (iii) the enterprise’s primary assets,
+accounting books and records, company seals, and board and shareholder resolutions, are located or maintained in mainland China; and (iv) at least 50% of voting board members
+or senior executives habitually reside in mainland China.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	60/180
+=== PAGE 61 ===
+Table of Contents
+58
+We believe that we are not a mainland China resident enterprise for PRC tax purposes. However, the tax resident status of an enterprise is subject to determination by the
+PRC tax authorities and uncertainties remain with respect to the interpretation of the term “de facto management body.” If the PRC tax authorities determine that we are a mainland
+China resident enterprise for enterprise income tax purposes, we could be subject to PRC tax at a rate of 25% on our worldwide income, which could materially reduce our net
+income, and we may be required to withhold a 10% withholding tax from dividends we pay to our shareholders that are non-resident enterprises, including the holders of our ADSs.
+In addition, non-resident enterprise shareholders (including our ADS holders) may be subject to PRC tax on gains realized on the sale or other disposition of ADSs or ordinary
+shares, if such income is treated as sourced from within the PRC. Furthermore, if we are deemed a mainland China resident enterprise, dividends payable to our non-mainland
+China individual shareholders (including our ADS holders) and any gain realized on the transfer of ADSs or ordinary shares by such shareholders may be subject to PRC tax at a
+rate of 10% in the case of non-mainland China enterprises or a rate of 20% in the case of non-mainland China individuals unless a reduced rate is available under an applicable tax
+treaty. It is unclear whether non-mainland China shareholders of our company would be able to claim the benefits of any tax treaties between their country of tax residence and the
+PRC in the event that we are treated as a mainland China resident enterprise. Any such tax may reduce the returns on your investment in the ADSs or ordinary shares.
+We face uncertainty with respect to indirect transfers of equity interests in mainland China resident enterprises by their non-resident holding companies.
+In February 2015, the State Administration of Taxation issued the Public Notice on Certain Corporate Income Tax Matters on Indirect Transfer of Properties by Non-
+Resident Enterprises, or SAT Circular 7. SAT Circular 7 governs the indirect transfer of equity interests of a mainland China resident enterprise and other taxable assets through
+transfer of an intermediate holding company incorporated outside of mainland China. In addition, SAT Circular 7 provides criteria for assessment of reasonable commercial
+purposes and has introduced safe harbors for internal group restructurings and the purchase and sale of equity through a public securities market. SAT Circular 7 also brings
+challenges to both non-mainland China transferor and transferee (or other person who is obligated to pay for the transfer) of taxable assets. Where a non-resident enterprise
+transfers taxable assets indirectly by disposing of the equity interests of a holding company, the non-resident enterprise as either transferor or transferee, or the mainland China
+entity that directly owns the taxable assets, may report the indirect transfer to the tax authorities. Using a “substance over form” principle, the PRC tax authority may disregard the
+existence of the holding company if it lacks a reasonable commercial purpose and was established for the purpose of reducing, avoiding or deferring PRC tax. As a result, gains
+derived from the indirect transfer may be subject to PRC enterprise income tax, and the transferee or other person who is obligated to pay for the transfer is obligated to withhold
+the applicable taxes, currently at a rate of 10% for the transfer of equity interests in a mainland China resident enterprise. Both the transferor and the transferee may be subject to
+penalties under PRC tax laws if the transferee fails to withhold the taxes and the transferor fails to pay the taxes.
+In October 2017, the State Administration of Taxation issued an Announcement on Issues Relating to Withholding at Source of Income Tax of Non-resident Enterprises, or
+SAT Circular 37, which became effective in December 2017. According to SAT Circular 37, where a non-resident enterprise fails to declare the tax payable pursuant to Article 39
+of the Enterprise Income Tax, the tax authority may order it to pay the tax due within required time limits, and the non-resident enterprise shall declare and pay the tax payable
+within such time limits specified by the tax authority. However, if the non-resident enterprise voluntarily declares and pays the tax payable before the tax authority orders it to do so
+within required time limits, it shall be deemed that such enterprise has paid the tax in time.
+We face uncertainties as to the reporting and other implications of certain past and future transactions where mainland China taxable assets are involved, such as
+restructurings carried out outside of mainland China, sale of the shares in our non-mainland China subsidiaries and investments. Our company may be subject to filing obligations
+or taxed if our company is transferor in such transactions, and may be subject to withholding obligations if our company is transferee in such transactions, under SAT Circular 7
+and SAT Circular 37. For transfer of shares in our company by investors who are non-mainland China resident enterprises, our subsidiaries may be requested to assist in the filing
+under the SAT circulars. As a result, we may be required to expend valuable resources to comply with the SAT circulars or to request the transferors from whom we purchase
+taxable assets to comply with these circulars, or to establish that our company should not be taxed under these circulars, which may have a material adverse effect on our financial
+condition and results of operations.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	61/180
+=== PAGE 62 ===
+Table of Contents
+59
+Under PRC laws, the approval of or filing with the CSRC or other PRC government authorities may be required in connection with our previous or future offerings, and, if
+required, we cannot predict whether or for how long we will be able to obtain such approval or complete such filing.
+Pursuant to the M&A Rules, a special purpose vehicle incorporated outside of mainland China that (i) was formed for listing purposes through the acquisition of mainland
+China companies and (ii) is controlled by mainland China persons or entities must obtain the approval of the CSRC before it can list its securities on a stock exchange outside of
+the PRC. Based on the advice of King & Wood Mallesons, our PRC legal counsel, we are of the view that we did not need, and will not need, to obtain the CSRC’s approval under
+the M&A Rules for our previous offerings. However, the interpretation and application of the regulations could change so that we may need to obtain the CSRC’s approval with
+respect to our previous or future offerings. To the extent such CSRC approvals are required, we cannot assure you that we would be able to obtain them in a timely manner. Any
+failure to obtain or delay in obtaining the requisite CSRC approvals for any of our previous or future offerings would subject us to sanctions imposed by the CSRC or other PRC
+regulatory authorities, which could include fines and penalties on our operations in mainland China, restrictions or limitations on our ability to pay dividends outside of mainland
+China.
+The PRC government authorities have recently indicated an intent to exert more oversight and control over securities offerings and other capital markets activities that are
+conducted outside of mainland China. In July 2021, the General Office of the Central Committee of the Communist Party of China and the General Office of the State Council
+issued the Opinions on Strictly Scrutinizing Illegal Securities Activities in Accordance with the Law. These opinions emphasized the need to, among other things, strengthen the
+supervision of listings conducted by companies with significant operations in mainland China. These opinions also proposed the development of a regulatory system to oversee
+companies with significant operations in mainland China that conduct listings in jurisdictions other than mainland China.
+In September 2024, the National Development and Reform Commission of the PRC, or the NDRC, and the Ministry of Commerce jointly issued the Special
+Administrative Measures (Negative List) for Foreign Investment Access (2024 Version), or the 2024 Negative List, which became effective on November 1, 2024. Pursuant to the
+2024 Negative List, a mainland China company that is engaged in business prohibited by the 2024 Negative List must obtain approval from the competent governmental authorities
+to seek an offering and listing of securities outside of mainland China. In addition, the foreign investors of such mainland China company may not be involved in the company’s
+operations and management, and their shareholding percentage is subject to the regulations on mainland China securities investments by foreign investors, which regulations are set
+out in more detail under “Item 4. Information on the Company—B. Business Overview—Regulations in the PRC—Regulations Relating to Foreign Investment.”
+On February 17, 2023, the CSRC released a set of regulations, including the Trial Administrative Measures of Overseas Securities Offering and Listing by Domestic
+Companies and five supporting guidelines, or, collectively, the Filing Measures, which took effect on March 31, 2023. The Filing Measures establish a new filing-based regime for
+regulating direct or indirect offerings and listings outside of mainland China. The Filing Measures require, among others, that the issuers of mainland China companies or their
+main operating entities in mainland China, in the case of indirect offering and listing in jurisdictions outside of mainland China, to file with the CSRC for such offering or listing
+within three working days after submitting the application documents for offerings and listings outside of mainland China. Companies that have already completed such listings or
+offerings before March 31, 2023 are not required to complete the filling procedures immediately but are required to file with the CSRC for their follow-on offerings. For details
+about the Filing Measures, see “Item 4. Information on the Company—B. Business Overview—Regulations in the PRC—Regulations Relating to Listings and M&A Outside of
+Mainland China.”
+If it is determined in the future that approval and filing from the CSRC or other regulatory authorities or other procedures, including the cybersecurity review under the
+Cybersecurity Review Measures, are required for our offerings, it is uncertain whether we can or how long it will take us to obtain such approval or complete such filing
+procedures. Any failure to obtain (including possible rescission of any approvals that had been obtained) or delay in obtaining such approval or completing such filing procedures
+for our offerings could subject us to penalties and sanctions such as fines and penalties on our operations in mainland China, orders limiting our ability to pay dividends outside of
+mainland China, reduction of our operating privileges in mainland China, or delay or restrictions on repatriation of the proceeds from offerings conducted outside of mainland
+China into mainland China. These penalties and sanctions could materially and adversely affect our business, financial condition, results of operations, and prospects, as well as the
+trading price of our securities. Similarly, the CSRC or other PRC regulatory authorities could also require us to halt offerings that we conduct outside of mainland China before
+settlement and delivery of the shares offered. Consequently, if investors engage in trading or hedging activities in anticipation of and prior to settlement and delivery, they do so at
+the risk that settlement and delivery may not occur. In addition, if the CSRC or other regulatory authorities subsequently promulgate new rules or explanations requiring that we
+obtain their approvals or accomplish the required filing or other regulatory procedures for our prior offerings, we may be unable to obtain a waiver of such approval requirements,
+if and when procedures are established to obtain such a waiver. Any uncertainties or negative publicity regarding such approval requirement could materially and adversely affect
+our business, prospects, financial condition, reputation, and the trading price of our listed securities.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	62/180
+=== PAGE 63 ===
+Table of Contents
+60
+The PCAOB had historically been unable to inspect our auditor in relation to their audit work performed for our financial statements and the inability of the PCAOB to
+conduct inspections of our auditor in the past has deprived our investors of the benefits of such inspections.
+Our auditor, the independent registered public accounting firm that issues the audit report included elsewhere in this annual report, as an auditor of companies that are
+traded publicly in the United States and a firm registered with the PCAOB, is subject to laws in the United States pursuant to which the PCAOB conducts regular inspections to
+assess its compliance with the applicable professional standards. The auditor is located in mainland China, a jurisdiction where the PCAOB was historically unable to conduct
+inspections and investigations completely before 2022. As a result, investors in the ADSs or our other securities did not benefit from such PCAOB inspections. The inability of the
+PCAOB to conduct inspections of auditors in mainland China and Hong Kong in the past has made it more difficult for the PCAOB to evaluate the effectiveness of our independent
+registered public accounting firm’s audit procedures or quality control procedures as compared to auditors that are subject to the PCAOB inspections. On December 15, 2022, the
+PCAOB issued a report that vacated its December 16, 2021 determination and removed mainland China and Hong Kong from the list of jurisdictions where it is unable to inspect
+or investigate completely registered public accounting firms. However, if the PCAOB determines in the future that it no longer has full access to inspect and investigate completely
+accounting firms in certain jurisdictions, and we use an accounting firm headquartered in one of these jurisdictions to issue an audit report on our financial statements filed with the
+SEC, investors in the ADSs or our other securities would no longer be able to benefit from PCAOB inspections, which may cause investors and potential investors in our ADSs to
+lose confidence in our audit procedures and reported financial information and the quality of our financial statements.
+Our ADSs may be prohibited from trading in the United States under the HFCA Act in the future if the PCAOB is unable to inspect or investigate completely auditors located
+in mainland China or Hong Kong. The delisting of the ADSs, or the threat of their being delisted, may materially and adversely affect the value of your investment.
+Pursuant to the HFCA Act, if the SEC determines that we have filed audit reports issued by a registered public accounting firm that has not been subject to inspections by
+the PCAOB for two consecutive years, the SEC will prohibit our shares or ADSs from being traded on a national securities exchange or in the over-the-counter trading market in
+the United States.
+On December 16, 2021, the PCAOB issued a report to notify the SEC of its determination that the PCAOB was unable to inspect or investigate completely registered
+public accounting firms headquartered in mainland China or Hong Kong and our auditor was subject to that determination. In May 2022, the SEC conclusively listed us as a
+Commission-Identified Issuer under the HFCA Act following the filing of our annual report on Form 20-F for the fiscal year ended December 31, 2021. On December 15, 2022, the
+PCAOB removed mainland China and Hong Kong from the list of jurisdictions where it is unable to inspect or investigate completely registered public accounting firms. As of the
+date of this annual report, the PCAOB has not issued any new determination that it is unable to inspect or investigate completely registered public accounting firms headquartered
+in any jurisdiction. For this reason, we do not expect to be identified as a Commission-Identified Issuer under the HFCA Act after we file this annual report on Form 20-F.
+Each year, the PCAOB will determine whether it can inspect and investigate completely audit firms in mainland China and Hong Kong, among other jurisdictions. If the
+PCAOB determines in the future that it no longer has full access to inspect and investigate completely accounting firms in mainland China and Hong Kong and we use an
+accounting firm headquartered in one of these jurisdictions to issue an audit report on our financial statements to be filed with the SEC, we would be identified as a Commission-
+Identified Issuer following the filing of the annual report on Form 20-F for the relevant fiscal year. In accordance with the HFCA Act, our securities would be prohibited from being
+traded on a national securities exchange or in the over-the-counter trading market in the United States if we are identified as a Commission-Identified Issuer for two consecutive
+years in the future. If our shares and ADSs are prohibited from trading in the United States, there is no certainty that we will be able to list on a non-U.S. exchange or that a market
+for our shares will develop outside of the United States. A prohibition of being able to trade in the United States would substantially impair your ability to sell or purchase our
+ADSs when you wish to do so, and the risk and uncertainty associated with delisting would have a negative impact on the price of our ADSs. Also, such a prohibition would
+significantly affect our ability to raise capital on terms acceptable to us, or at all, which would have a material adverse impact on our business, financial condition, and prospects.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	63/180
+=== PAGE 64 ===
+Table of Contents
+61
+It may be difficult for non-PRC regulators to conduct investigations or collect evidence within China.
+Shareholder claims or regulatory investigations that are common in the United States generally are difficult to pursue as a matter of law or practicality in China. For
+example, in China, there are significant legal and other obstacles to providing information needed for regulatory investigations or litigation initiated outside China. Although the
+authorities in China may establish a regulatory cooperation mechanism with the securities regulatory authorities of another country or region to implement cross-border supervision
+and administration, such cooperation with the securities regulatory authorities in the Unities States may not be efficient in the absence of a mutual and practical cooperation
+mechanism. Furthermore, according to Article 177 of the PRC Securities Law, or Article 177, which became effective in March 2020, no securities regulator outside of China is
+allowed to directly conduct investigations or collect evidence within the territory of the PRC. While detailed interpretation of or implementation of rules under Article 177 have yet
+to be promulgated, the inability for such securities regulator to directly conduct investigations or evidence collection activities within China may further increase difficulties faced
+by you in protecting your interests.
+Risks Related to Our ADSs
+The trading price of our ADSs may be volatile, which could result in substantial losses to investors.
+Since our ADSs became listed on the Nasdaq Global Select Market on July 26, 2018, the trading price of our ADSs has fluctuated significantly. The trading price of our
+ADSs may be volatile and could fluctuate widely due to factors beyond our control. This may happen because of broad market and industry factors, including the performance and
+fluctuation of the market prices of other companies with business operations located in China that have listed their securities in the United States. The trading performances of these
+other companies’ securities, including internet and e-commerce companies, may affect the attitudes of investors toward similar companies listed in the United States, which
+consequently may impact the trading performance of our ADSs, regardless of our actual operating performance. In addition, any negative news or perceptions about inadequate
+corporate governance practices or fraudulent accounting, corporate structure or matters of these other companies may also negatively affect the attitudes of investors towards
+companies with business operations in China in general, including us, regardless of our conduct. In addition, securities markets may from time to time experience significant price
+and volume fluctuations that are not related to our operating performance, such as the large decline in share prices in the United States, which may have a material and adverse
+effect on the trading price of our ADSs. In addition to market and industry factors, the price and trading volume for our ADSs may be highly volatile for factors specific to our own
+operations, including the following:
+● 	variations in our revenues, earnings and cash flow;
+● 	announcements of new investments, acquisitions, strategic partnerships or joint ventures by us or our competitors;
+● 	announcements of new offerings, solutions and expansions by us or our competitors;
+● 	changes in financial estimates by securities analysts;
+● 	detrimental adverse publicity about us, our brands, our services or our industry;
+● 	additions or departures of key personnel;
+● 	release of lock-up or other transfer restrictions on our outstanding equity securities or sales of additional equity securities;
+● 	convertible arbitrage strategy employed by certain investors in the convertible notes offered in the 2025 Notes, including related short selling of our ADS; and
+● 	potential litigation or regulatory investigations.
+Any of these factors may result in large and sudden changes in the volume and price at which our ADSs will trade.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	64/180
+=== PAGE 65 ===
+Table of Contents
+62
+In the past, shareholders of public companies have often brought securities class action suits against those companies following periods of instability in the market price of
+their securities, such as the putative class action lawsuits we disclosed in the “Item 8. Financial Information—A. Consolidated Statements and Other Financial Information—Legal
+Proceedings.” These putative class action suits could divert a significant amount of our management’s attention and other resources from our business and operations and require us
+to incur significant expenses to defend the suits, which could harm our results of operations. Moreover, these class action suits, whether or not successful, could harm our
+reputation and restrict our ability to raise capital in the future. In addition, if a claim is successfully made against us, we may be required to pay significant damages or
+indemnification claims, which could have a material adverse effect on our financial condition and results of operations.
+Conversion of the 2025 Notes may dilute the ownership interest of the existing shareholders, including holders who had previously converted their 2025 Notes.
+The conversion of some or all of the 2025 Notes, will dilute the ownership interests of existing shareholders and existing holders of our ADSs. Any sales in the public
+market of the ADSs, if any, issuable upon such conversion may increase the opportunities to create short positions with respect to the ADSs, which could adversely affect prevailing
+market prices of our ADSs. In addition, the existence of the 2025 Notes may encourage short selling by market participants because the conversion of the 2025 Notes could depress
+the price of our ADSs. The price of our ADSs could be affected by possible sales of our ADSs by investors who view the 2025 Notes as a more attractive means of equity
+participation in us and by hedging or arbitrage trading activity, which we expect to occur involving our ADSs.
+If securities or industry analysts do not publish research or reports about our business, or if they adversely change their recommendations regarding our ADSs, the market
+price for our ADSs and trading volume could decline.
+The trading market for our ADSs will be influenced by research or reports that industry or securities analysts publish about our business. If one or more analysts who
+cover us downgrade our ADSs, the market price for our ADSs would likely decline. If one or more of these analysts cease to cover us or fail to regularly publish reports on us, we
+could lose visibility in the financial markets, which in turn could cause the market price or trading volume for our ADSs to decline.
+Techniques employed by short sellers may drive down the market price of the ADSs.
+Short selling is the practice of selling securities that a seller does not own but rather has borrowed from a third party with the intention of buying identical securities back
+at a later date to return to the lender. Short sellers hope to profit from a decline in the value of the securities between the sale of the borrowed securities and the purchase of the
+replacement shares, as short sellers expect to pay less in that purchase than they received in the sale. As it is in short sellers’ interest for the price of the security to decline, many
+short sellers publish, or arrange for the publication of, negative opinions and allegations regarding the issuer and its business prospects in order to create negative market
+momentum and generate profits for themselves after selling a security short. These short attacks have, in the past, led to selling of shares in the market.
+We have been the subject of short selling, and it is not clear what long-term effect such negative publicity could have on us. We may also be subject to short seller attacks
+from time to time in the future. If we were to become the subject of any unfavorable allegations, whether such allegations are proven to be true or untrue, we may have to expend a
+significant amount of resources to investigate such allegations and/or defend ourselves. While we would strongly defend against any such short seller attacks, we may be
+constrained in the manner in which we can proceed against the short sellers by principles of freedom of speech, applicable state law or issues of commercial confidentiality. Such a
+situation could be costly and time-consuming, and could divert management’s attention from the day-to-day operations of our company. Even if such allegations are ultimately
+proven to be groundless, allegations against us could severely impact the market price of our ADSs and our business operations.
+The sale or availability for sale of substantial amounts of our ADSs could adversely affect their market price.
+Sales of substantial amounts of our ADSs in the public market or the perception that these sales could occur, could adversely affect the market price of our ADSs and could
+materially impair our ability to raise capital through equity offerings in the future. We cannot predict what effect, if any, market sales of securities held by our significant
+shareholders or any other shareholder or the availability of these securities for future sale will have on the market price of our ADSs.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	65/180
+=== PAGE 66 ===
+Table of Contents
+63
+Because we do not expect to pay dividends in the foreseeable future, you must rely on a price appreciation of our ADSs for return on your investment.
+We currently intend to retain most, if not all, of our available funds and any future earnings to fund the development and growth of our business. As a result, we do not
+expect to pay any cash dividends in the foreseeable future. Therefore, you should not rely on an investment in our ADSs as a source for any future dividend income.
+Our board of directors has complete discretion as to whether to distribute dividends, subject to certain requirements of Cayman Islands law. In addition, our shareholders
+may by ordinary resolution declare a dividend, but no dividend may exceed the amount recommended by our directors. Under Cayman Islands law, a Cayman Islands company
+may pay a dividend out of either profit or share premium account, provided that in no circumstances may a dividend be paid if this would result in the company being unable to pay
+its debts as they fall due in the ordinary course of business. Even if our board of directors decides to declare and pay dividends, the timing, amount and form of future dividends, if
+any, will depend on our future results of operations and cash flow, our capital requirements and surplus, the amount of distributions, if any, we receive from our subsidiaries, our
+financial condition, contractual restrictions and other factors deemed relevant by our board of directors. Accordingly, the return on your investment in our ADSs will likely depend
+entirely upon any future price appreciation of our ADSs. There is no guarantee that our ADSs will appreciate in value or even maintain the price at which you purchased the ADSs.
+You may not realize a return on your investment in our ADSs and you may even lose your entire investment in our ADSs.
+Our memorandum and articles of association contain anti-takeover provisions that could have a material adverse effect on the rights of holders of our ordinary shares and
+ADSs.
+Our currently effective memorandum and articles of association contain provisions to limit the ability of others to acquire control of our company or cause us to engage in
+change-of-control transactions. These provisions could have the effect of depriving our shareholders of an opportunity to sell their shares at a premium over prevailing market
+prices by discouraging third parties from seeking to obtain control of our company in a tender offer or similar transaction. Our board of directors has the authority, without further
+action by our shareholders, to issue preferred shares in one or more series and to fix their designations, powers, preferences, privileges, and relative participating, optional or special
+rights and the qualifications, limitations or restrictions, including dividend rights, conversion rights, voting rights, terms of redemption and liquidation preferences, any or all of
+which may be greater than the rights associated with our ordinary shares, in the form of ADS or otherwise. Preferred shares could be issued quickly with terms calculated to delay
+or prevent a change in control of our company or make removal of management more difficult. If our board of directors decides to issue preferred shares, the price of our ADSs
+may fall and the voting and other rights of the holders of our ordinary shares and ADSs may be materially and adversely affected.
+You may face difficulties in protecting your interests, and your ability to protect your rights through U.S. courts may be limited, because we are incorporated under Cayman
+Islands law.
+We are an exempted company incorporated under the laws of the Cayman Islands. Our corporate affairs are governed by our memorandum and articles of association, the
+Companies Act (As Revised) of the Cayman Islands and the common law of the Cayman Islands. The rights of shareholders to take action against our directors, actions by our
+minority shareholders and the fiduciary duties of our directors to us under Cayman Islands law are to a large extent governed by the common law of the Cayman Islands. The
+common law of the Cayman Islands is derived in part from comparatively limited judicial precedent in the Cayman Islands as well as from the common law of England, the
+decisions of whose courts are of persuasive authority, but are not binding, on a court in the Cayman Islands. The rights of our shareholders and the fiduciary duties of our directors
+under Cayman Islands law are not as clearly established as they would be under statutes or judicial precedent in some jurisdictions in the United States. In particular, the Cayman
+Islands has a less developed body of securities laws than the United States. Some U.S. states, such as Delaware, have more fully developed and judicially interpreted bodies of
+corporate law than the Cayman Islands. In addition, Cayman Islands companies may not have standing to initiate a shareholder derivative action in a federal court of the United
+States.
+Shareholders of Cayman Islands exempted companies like us have no general rights under Cayman Islands law to inspect corporate records (except the memorandum and
+articles of association, the register of mortgages and charges and any special resolutions passed by the shareholders) or to obtain copies of lists of shareholders of these companies.
+Our directors have discretion under our currently effective articles of association to determine whether or not, and under what conditions, our corporate records may be inspected
+by our shareholders, but are not obliged to make them available to our shareholders. This may make it more difficult for you to obtain the information needed to establish any facts
+necessary for a shareholder motion or to solicit proxies from other shareholders in connection with a proxy contest.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	66/180
+=== PAGE 67 ===
+Table of Contents
+64
+As a result of all of the above, our public shareholders may have more difficulty in protecting their interests in the face of actions taken by management, members of the
+board of directors or controlling shareholders than they would as public shareholders of a company incorporated in the United States.
+ADSs holders may not be entitled to a jury trial with respect to claims arising under the deposit agreements, which could result in less favorable outcomes to the plaintiff(s) in
+any such action.
+The deposit agreements governing the ADSs representing our ordinary shares provide that, subject to the depositary’s right to require a claim to be submitted to arbitration,
+the federal or state courts in the City of New York have exclusive jurisdiction to hear and determine claims arising under the deposit agreements and in that regard, to the fullest
+extent permitted by law, ADS holders waive the right to a jury trial of any claim they may have against us or the depositary arising out of or relating to our shares, the ADSs or the
+deposit agreements, including any claim under the U.S. federal securities laws.
+If we or the depositary opposed a jury trial demand based on the waiver, the court would determine whether the waiver was enforceable based on the facts and
+circumstances of that case in accordance with the applicable U.S. state and federal law. To our knowledge, the enforceability of a contractual pre-dispute jury trial waiver in
+connection with claims arising under the U.S. federal securities laws has not been finally adjudicated by the United States Supreme Court. However, based on past court decisions,
+we believe that a contractual pre-dispute jury trial waiver provision is generally enforceable, including under the laws of the State of New York, which govern the deposit
+agreements. In determining whether to enforce a contractual pre-dispute jury trial waiver provision, courts will generally consider whether a party knowingly, intelligently and
+voluntarily waived the right to a jury trial. We believe that this is the case with respect to the deposit agreements and the ADSs. It is advisable that you consult legal counsel
+regarding the jury waiver provision under the deposit agreements before investing in the ADSs.
+If you or any other holders or beneficial owners of ADSs bring a claim against us or the depositary in connection with matters arising under the deposit agreements or the
+ADSs, including claims under U.S. federal securities laws, you or such other holder or beneficial owner may not be entitled to a jury trial with respect to such claims, which may
+have the effect of limiting and discouraging lawsuits against us and/or the depositary. If a lawsuit is brought against us and/or the depositary under the deposit agreements, it may
+be heard only by a judge or justice of the applicable trial court, which would be conducted according to different civil procedures and may result in different outcomes than a trial
+by jury would have had, including results that could be less favorable to the plaintiff(s) in any such action.
+Nevertheless, if this jury trial waiver provision is not enforced, to the extent a court action proceeds, it would proceed under the terms of the deposit agreements with a
+jury trial. No condition, stipulation or provision of the deposit agreements or ADSs serves as a waiver by any holder or beneficial owner of ADSs or by us or the depositary of
+compliance with the U.S. federal securities laws and the rules and regulations promulgated thereunder.
+Certain judgments obtained against us by our shareholders may not be enforceable.
+We are a Cayman Islands exempted company and a significant portion of our assets are located outside of the United States. A significant portion of our business is
+conducted outside the United States. In addition, most of our current directors and officers are nationals and residents of countries other than the United States. A significant portion
+of the assets of these persons may be located outside the United States. As a result, it may be difficult or impossible for you to bring an action against us or against these individuals
+in the United States in the event that you believe that your rights have been infringed upon under the U.S. federal securities laws or otherwise. Even if you are successful in
+bringing an action of this kind, the laws of the Cayman Islands and of China may render you unable to enforce a judgment against our assets or the assets of our directors and
+officers.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	67/180

@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #f4f6f9;
+  --foreground: #1a2535;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-pdd-navy: #0f1a2e;
+  --color-pdd-blue: #1a3a5c;
+  --color-pdd-accent: #e8651a;
+  --color-pdd-gold: #e8b84b;
+  --color-pdd-light: #f4f6f9;
+  --color-pdd-muted: #8a97a8;
+  --color-pdd-border: #e2e8f0;
+  --color-pdd-red: #d94f4f;
+  --color-pdd-green: #2e8b57;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #f4f6f9;
+  color: #1a2535;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }

@@ -1,0 +1,423 @@
+Risks Related to Doing Business in China
+Changes in China’s economic, political or social conditions or government policies could have a material adverse effect on our business and operations.
+A significant portion of our assets and operations is located in China. Accordingly, our business, financial condition, results of operations and prospects may be influenced
+to a significant degree by political, economic and social conditions in China generally. The Chinese economy differs from the economies of most developed countries in certain
+respects, including the level of government involvement, level of development, growth rate, control of currency exchange and allocation of resources. Although the Chinese
+government has implemented measures emphasizing the utilization of market forces for economic reform, the reduction of state ownership of productive assets, and the
+establishment of improved corporate governance in business enterprises, a substantial portion of productive assets in China is still owned by the government. In addition, the
+Chinese government continues to play a significant role in regulating industry development by imposing industrial policies.
+The Chinese government also influences and drives China’s economic growth by allocating resources, controlling payment of obligations denominated in currencies other
+than Renminbi, setting monetary policy, and providing preferential treatment to particular industries or companies.
+While the Chinese economy has experienced significant growth over the past decades, growth has been uneven, both geographically and among various sectors of the
+economy, and the rate of growth has been slowing since 2010. According to the National Bureau of Statistics of China, China’s real GDP growth rate was 3.0%, 5.2% and 5.0% in
+2022, 2023 and 2024, respectively. There have also been concerns about geopolitical conditions in certain regions or around the world, which may result in or intensify potential
+conflicts in relation to territorial, regional security and trade disputes. Changes in economic conditions in China, in the policies of the Chinese government or in the laws and
+regulations in China may have a material effect on the overall economic growth of China, which could adversely affect our business and operating results, lead to reduction in
+demand for our services and adversely affect our competitive position. Any disruptions or continuing or worsening slowdown could significantly reduce commerce activities in
+China, which could lead to significant reduction in merchants’ demand for and spending on the various services we offer. An economic downturn, whether actual or perceived, a
+further decrease in economic growth rates or an otherwise uncertain economic outlook in China could have a material adverse effect on business and consumer spending and, as a
+result, adversely affect our business, financial condition and results of operations. The Chinese government has implemented various measures to encourage economic growth and
+guide the allocation of resources. Some of these measures may benefit the overall Chinese economy, but may have a negative effect on us. For example, our financial condition and
+results of operations may be adversely affected by government control over capital investments or changes in tax regulations.
+In addition, because we hold a significant amount of cash and cash equivalents and short-term investments, if financial institutions and issuers of financial instruments that
+we hold become insolvent or if the market for these financial instruments becomes illiquid as a result of a severe economic downturn, our business and financial condition could be
+materially and adversely affected.
+The regulatory environment in China is complex and evolving, which could adversely affect us.
+We conduct our business in China primarily through our PRC subsidiaries, the VIE and its subsidiaries. Our operations in China are governed by PRC laws and
+regulations. Our PRC subsidiaries are subject to laws and regulations applicable to foreign investment in China. The PRC legal system is a civil law system based on written
+statutes. Unlike the common law system, prior court decisions under a civil law system may be cited for reference but have limited precedential value. In addition, any new or
+changes in PRC laws and regulations related to foreign investment in China could affect the business environment and our ability to operate our business in China.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	54/180
+
+-- 54 of 180 --
+
+Table of Contents
+52
+From time to time, we may have to resort to administrative and court proceedings to enforce our legal rights. Any administrative and court proceedings in China may be
+protracted, resulting in substantial costs and diversion of resources and management’s attention. Since PRC administrative and judicial authorities have significant discretion in
+interpreting and implementing statutory provisions and contractual terms, it may be difficult to evaluate the outcome of administrative and court proceedings and the level of legal
+protection we enjoy. These uncertainties may impede our ability to enforce the contracts we have entered into and could materially and adversely affect our business and results of
+operations.
+Furthermore, the PRC legal system is based in part on government policies and internal rules, some of which may have retroactive effect. As a result, we may not be aware
+of our violation of any of these policies and rules until sometime after the violation. Such unpredictability could adversely affect our business and impede our ability to continue
+our operations.
+We may be adversely affected by the complexity, uncertainties and changes in the PRC’s regulation of internet-related businesses and companies, and any lack of requisite
+approvals, licenses or permits applicable to our business may have a material adverse effect on our business and results of operations.
+The PRC government regulates many aspects of the internet industry, including foreign ownership of, and the licensing and permit requirements pertaining to, companies
+in the internet industry. These internet-related laws and regulations are relatively new and evolving. As a result, in certain circumstances it may be difficult to determine what
+actions or omissions may violate applicable laws and regulations.
+We only have contractual control over the Pinduoduo platform. We do not directly own the Pinduoduo platform due to the restrictions on foreign investment in businesses
+providing value-added telecommunications services in China, including e-commerce services and internet content-related services. This may significantly disrupt our business,
+subject us to sanctions, compromise enforceability of related contractual arrangements, or have other harmful effects on us.
+The evolving PRC regulatory system for the internet industry may lead to the establishment of new regulatory agencies. For example, in May 2011, the State Council
+announced the establishment of the State Internet Information Office (with the involvement of the State Council Information Office, the MIIT and the Ministry of Public Security).
+The primary role of the State Internet Information Office is to facilitate the policy-making and legislative development in this field, to direct and coordinate with the relevant
+departments in connection with online content administration and to deal with cross-ministry regulatory matters in relation to the internet industry.
+The Circular on Strengthening the Administration of Foreign Investment in and Operation of Value-added Telecommunications Business, issued by the MIIT in July 2006,
+prohibits PRC telecommunications service providers from leasing, transferring or selling VATS Licenses to any foreign investor in any form, or providing any resources, sites or
+facilities to any foreign investor for their illegal operation of a telecommunications business in China. According to this circular, either the holder of a value-added
+telecommunications services operation permit or its shareholders must directly own the domain names and trademarks used by such license holders in their provision of value-
+added telecommunications services. The circular also requires each license holder to have the necessary facilities, including servers, for its approved business operations and to
+maintain such facilities in the regions covered by its license. Shanghai Xunmeng owns the relevant domain names and trademarks in connection with the Pinduoduo platform and
+has the necessary personnel to operate the Pinduoduo platform.
+The landscape of PRC laws, regulations and policies relating to the internet industry is complex and developing. There are uncertainties regarding the interpretation and
+enforcement of PRC laws, rules, and regulations. Existing laws, regulations and policies are relatively new and have been applied and interpreted for only a short period of time.
+New laws, regulations or policies may also be adopted in the future or evolve quickly with little advance notice. Determining the legality of existing and future foreign investments
+in, and the businesses and activities of, internet businesses in China, including the Pinduoduo platform, is therefore a complex and evolving process. We cannot assure you that the
+Pinduoduo platform has obtained all the permits or licenses required for conducting its business or will be able to maintain its existing licenses or obtain new ones. If the PRC
+government determines that the Pinduoduo platform was operating without the proper approvals, licenses or permits or promulgates new laws and regulations that require
+additional approvals or licenses or imposes additional restrictions on any part of the operations of the Pinduoduo platform, the PRC government has the power to, among other
+things, levy fines, confiscate income, revoke business licenses, and require the Pinduoduo platform to discontinue the relevant part of its business or impose restrictions on the
+affected portion of the Pinduoduo platform. Any of these actions by the PRC government may have a material adverse effect on our business and results of operations.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	55/180
+
+-- 55 of 180 --
+
+Table of Contents
+53
+The PRC government’s significant oversight and discretion over our business operations could result in a material change in our operations and the value of our ADSs.
+Our operations in China are governed by PRC laws and regulations. The PRC government has significant oversight and discretion over the conduct of our business. The
+PRC government has released regulations and policies that have impacted various industries in general and specific operators within such industries, and may in the future release
+new regulations or policies that could intervene in or influence our operations or the industry sectors in which we operate. The PRC government may also require us to obtain new
+permits or approvals to continue our operations. If we fail to comply with these regulations, policies or requirements, the enforcement actions taken by the PRC government may
+intervene or influence our operations at any time and it could result in a material adverse change in our operations and the value of our ADSs. In addition, the PRC government has
+indicated an intent to exert more oversight and control over offerings conducted outside of mainland China and foreign investment in mainland China-based companies. Any such
+actions could significantly limit or completely hinder our ability to offer or continue to offer our ADSs to investors and cause the value of our ADSs to significantly decline or
+become worthless. Therefore, investors of our company and our business face uncertainty from potential actions taken by regulators that may affect our business and the value of
+our ADSs.
+Discontinuation of any preferential tax treatments or imposition of any additional taxes could adversely affect our financial condition and results of operations.
+Each of Shanghai Xunmeng and Walnut Shanghai has been recognized as a “high and new technology enterprise” and is eligible for a preferential corporate income tax
+rate of 15% until 2026. Shenzhen Qianhai Xinzhijiang Information Technology Co., Ltd., one of our PRC subsidiaries in Qianhai District, Shenzhen, Guangdong Province, is also
+eligible for a preferential corporate income tax rate of 15% until 2025. These preferential corporate income tax treatments are subject to the discretion of the governmental
+authorities. The discontinuation of any preferential tax treatments or the imposition of any additional taxes could adversely affect our financial condition and results of operations.
+You may experience difficulties in effecting service of legal process, enforcing judgments or bringing actions in China against us or our management named in the annual
+report based on non-PRC laws.
+We are an exempted company incorporated under the laws of the Cayman Islands. Through our PRC subsidiaries, the VIE, and the VIE’s subsidiaries, we conduct a
+significant portion of our operations in China and a significant portion of our assets are located in China. It may be difficult for you to effect service of process upon us or our
+directors and officers residing outside the United States. It may also be difficult for you to enforce in U.S. courts judgments obtained in U.S. courts based on the civil liability
+provisions of the U.S. federal securities laws against us and our officers and directors as most of our current directors and officers are nationals and residents of countries other than
+the United States and a significant portion of the assets of these persons may be located outside the United States. In addition, there is uncertainty as to whether the courts of the
+Cayman Islands or the PRC would recognize or enforce judgments of U.S. courts against us or such persons predicated upon the civil liability provisions of the securities laws of
+the United States or any state.
+The recognition and enforcement of non-PRC judgments are provided for under the PRC Civil Procedures Law. PRC courts may recognize and enforce non-PRC
+judgments in accordance with the requirements of the PRC Civil Procedures Law based either on treaties between China and the country where the judgment is made or on
+principles of reciprocity between jurisdictions. China does not have any treaties or other forms of written arrangement with the United States that provide for the reciprocal
+recognition and enforcement of foreign judgments. In addition, according to the PRC Civil Procedures Law, the PRC courts will not enforce a non-PRC judgment against us or our
+directors and officers if they decide that the judgment violates the basic principles of PRC laws or national sovereignty, security or public interest. As a result, it is uncertain
+whether and on what basis a PRC court would enforce a judgment rendered by a court in the United States.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	56/180
+
+-- 56 of 180 --
+
+Table of Contents
+54
+We may rely on distributions and advances paid by our mainland China subsidiaries to fund any cash and financing requirements we may have, and any limitation on the
+ability of our mainland China subsidiaries to make payments to us could have a material and adverse effect on our ability to conduct our business.
+We are a Cayman Islands holding company and we may rely on distributions and advances from our mainland China subsidiaries, as well as service fees paid by the VIE
+and its subsidiaries pursuant to our contractual arrangements with them, to meet our cash requirements, including the funds necessary to pay dividends and other cash distributions
+to our shareholders to the extent we elect to make such distributions. If any of our mainland China subsidiaries incur debt on its own behalf, the instruments governing the debt may
+restrict its ability to pay dividends or make other distributions to us. Under PRC laws and regulations, our mainland China subsidiaries may pay dividends only out of its respective
+accumulated profits as determined in accordance with PRC accounting standards and regulations. In addition, a mainland China company is required to set aside at least 10% of its
+after-tax profits each year, if any, to fund a certain statutory reserve fund, until the aggregate amount of such fund reaches 50% of its registered capital. At its discretion, a mainland
+China company may allocate a portion of its after-tax profits based on PRC accounting standards to a staff welfare and bonus fund. These reserve funds and staff welfare and bonus
+funds cannot be distributed to us as dividends.
+Our mainland China subsidiaries generate primarily all of their revenue in Renminbi, which is not freely convertible into other currencies. As a result, any restrictions on
+currency exchange may limit the ability of our mainland China subsidiaries to use their Renminbi-denominated revenues to pay dividends to us.
+Additional regulatory requirements or a more substantial vetting process may be adopted by SAFE for cross-border transactions falling under both current accounts and
+capital accounts. Any limitation on the ability of our mainland China subsidiaries to pay dividends or make other kinds of payments to us, or on the ability of the VIE and its
+subsidiaries to pay service fees to us, could materially and adversely limit our ability to grow, make investments or acquisitions that could be beneficial to our business, pay
+dividends, or otherwise fund and conduct our business.
+In addition, the Enterprise Income Tax Law and its implementation rules provide that a withholding tax rate of up to 10% will be applicable to dividends payable by
+mainland China companies to non-resident enterprises unless otherwise exempted or reduced according to treaties or arrangements between the PRC central government and
+governments of other countries or regions where the non-resident enterprises are incorporated.
+PRC regulations on loans to and direct investment in mainland China entities may delay or prevent us from using the proceeds of any financing conducted outside of
+mainland China to make loans or additional capital contributions to our mainland China subsidiaries, which could materially and adversely affect our liquidity and our ability
+to fund and expand our business.
+We are a Cayman Islands holding company, and a significant portion of our holdings conduct operations in China. We may make loans to our mainland China subsidiaries,
+the VIE and its subsidiaries, but these loans are subject to limits in size and may need to be approved by or registered with the governmental authorities. Besides loans, we may also
+make additional capital contributions to our mainland China subsidiaries. Any loans to our PRC wholly foreign owned enterprises are subject to foreign exchange loan registrations.
+In addition, a PRC foreign-invested enterprise must use its capital for its own use in furtherance of bona fide purposes within its business scope. The capital of a PRC foreign-
+invested enterprise may not be used, whether directly or indirectly, (i) to make payments for purposes beyond the business scope of the enterprise or which are otherwise prohibited
+by the law; (ii) for investments in securities or any other instruments other than banks’ principal-secured products unless otherwise specifically permitted by law; (iii) to grant loans
+to non-affiliated enterprises, except where it is expressly permitted in the enterprise’s business license; and (iv) to pay for expenses related to the purchase of real estate that is not
+for self-use, unless the enterprise is a PRC foreign-invested real estate enterprise.
+In light of the various requirements imposed by PRC regulations on loans to and direct investment in mainland China entities, we cannot assure you that we will be able to
+complete the necessary government registrations or obtain the necessary government approvals or filings on a timely basis, if at all, with respect to future loans we make to our
+mainland China subsidiaries or the VIE or with respect to future capital contributions we make to our mainland China subsidiaries. If we fail to complete such registrations or
+obtain such approvals, our ability to use the proceeds from financings conducted outside of mainland China and to capitalize or otherwise fund our mainland China operations may
+be negatively affected, which could materially and adversely affect our liquidity and our ability to fund and expand our business.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	57/180
+
+-- 57 of 180 --
+
+Table of Contents
+55
+Governmental control of currency conversion may limit our ability to utilize our revenues effectively and affect the value of your investment.
+The PRC government imposes regulatory requirements on the convertibility of the Renminbi into other currencies and, in certain cases, the remittance of currency out of
+mainland China. To the extent cash in our business is in mainland China, such cash may not be available to fund operations or for other use outside of mainland China due to
+restrictions and limitations imposed by the governmental authorities on currency conversion, cross-border transactions and cross-border capital flows.
+We receive a significant portion of our revenues in Renminbi. Under our current corporate structure, our Cayman Islands holding company may rely on distributions and
+advances from our mainland China subsidiaries, as well as service fees from the VIE and its subsidiaries, to fund our cash and financing requirements. Under existing PRC foreign
+exchange regulations, payments of current account items, including profit distributions, interest payments and trade and service-related foreign exchange transactions, can be made
+in currencies other than Renminbi without prior approval of SAFE by complying with certain procedural requirements. Specifically, under the existing exchange restrictions,
+without prior approval of SAFE, cash generated from the operations of our subsidiaries in mainland China may be used to pay dividends to entities outside of mainland China,
+including our Cayman Islands holding company. However, approval from or registration with appropriate government authorities is required where Renminbi is to be converted
+into other currencies and remitted out of mainland China to pay capital expenses such as the repayment of loans denominated in currencies other than Renminbi. As a result, we
+need to obtain SAFE approval to use cash generated from the operations of our mainland China subsidiaries, the VIE and its subsidiaries to pay off any foreign currency debt that
+our mainland China subsidiaries, the VIE or its subsidiaries may owe to entities outside of mainland China, or to make other capital expenditure payments outside of mainland
+China in a currency other than Renminbi.
+The PRC government may impose more restrictive foreign exchange policies and step up scrutiny of major cross-border capital movements. If the foreign exchange
+control system prevents us from satisfying our multi-currency demands, we may not be able to utilize cash held in mainland China to fund any cash or financing requirements we
+may have outside of mainland China or pay dividends to our shareholders, including holders of our ADSs.
+Certain PRC regulations may make it more difficult for us to pursue growth through acquisitions.
+The Regulations on Mergers and Acquisitions of Domestic Enterprises by Foreign Investors, or the M&A Rules, established additional procedures and requirements that
+could make merger and acquisition activities more time-consuming and complex. The M&A Rules require, among other things, that the Ministry of Commerce be notified in
+advance of any change-of-control transaction in which an investor based outside of mainland China acquires control of a mainland China enterprise and involves any of the
+following circumstances: (i) an important industry is concerned, (ii) the transaction involves factors that impact or may impact national economic security, or (iii) the transaction
+will lead to a change in control of an enterprise that holds a famous trademark or a PRC time-honored brand. The M&A Rules also require that, in accordance with the Anti-
+monopoly Law promulgated by the Standing Committee of the National People’s Congress, which was most recently amended in 2022, any merger and acquisitions of PRC
+enterprises which are deemed concentrations and involve parties with specified turnover thresholds must be cleared by the Ministry of Commerce before they can be completed. In
+addition, the PRC national security review rules that became effective in September 2011 require acquisitions by non-mainland China investors of companies engaged in military
+related or certain other industries that are crucial to Chinese national security be subject to security review before consummation of any such acquisition. We may pursue potential
+strategic acquisitions that are complementary to our business and operations. Complying with the requirements of these regulations to complete such transactions could be time-
+consuming, and any required approval processes, including obtaining approval or clearance from the Ministry of Commerce, may delay or inhibit our ability to complete such
+transactions, which could affect our ability to expand our business or maintain our market share.
+We are subject to anti-monopoly laws and regulations with respect to investments in or by us. For example, our operations in the PRC are subject to the PRC Anti-
+monopoly Law, pursuant to which companies conducting certain investments and acquisitions relating to businesses in China must file a notification with the PRC regulator in
+advance. Furthermore, in February 2021, the Anti-monopoly Committee of the State Council published the Anti-monopoly Guidelines for the Platform Economy Sector, which
+provide that concentrations involving companies with VIE structure fall within the scope of the SAMR’s merger control review if certain reporting thresholds are met. Any failure
+or perceived failure to comply with the anti-monopoly laws and guidelines relating to investments in or by us may result in governmental investigations or enforcement actions,
+litigations or claims against us and could have an adverse effect on our business, financial condition and results of operations.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	58/180
+
+-- 58 of 180 --
+
+Table of Contents
+56
+PRC regulations relating to overseas investment activities by mainland China residents may limit our subsidiaries’ ability to change their registered capital or distribute profits
+to us or otherwise expose us or our mainland China resident beneficial owners to liability and penalties under PRC laws.
+In July 2014, SAFE promulgated the Circular on Relevant Issues Concerning Foreign Exchange Control on Domestic Residents’ Overseas Investment and Financing and
+Roundtrip Investment Through Special Purpose Vehicles, or SAFE Circular 37. SAFE Circular 37 requires mainland China residents (including mainland China individuals and
+corporate entities, as well as individuals that are deemed to be mainland China residents for foreign exchange administration purposes) to register with SAFE or its local branches
+in connection with their direct or indirect overseas investment activities. SAFE Circular 37 further requires registrants to amend their SAFE registrations if such special purpose
+vehicle experiences material changes, such as a (i) change in name, (ii) change in the composition of its mainland China shareholders, (iii) increase or decrease in capital
+contributions, (iv) share transfer or exchange, or (v) merger or division. SAFE Circular 37 is applicable to our shareholders who are mainland China residents and may be
+applicable to any acquisitions that we make outside of mainland China in the future.
+If our shareholders who are mainland China residents fail to make the required registration or to update the previously filed registration, our mainland China subsidiaries
+may be prohibited from distributing their profits or the proceeds from any capital reduction, share transfer or liquidation to us, and we may also be prohibited from making
+additional capital contributions into our mainland China subsidiaries. Moreover, pursuant to the Notice on Further Simplifying and Improving Foreign Exchange Administration
+Policy on Direct Investment, applications for foreign exchange registration of inbound foreign direct investments and outbound overseas direct investments, including those
+required under SAFE Circular 37, will be filed with qualified banks instead of SAFE. The qualified banks will directly examine the applications and accept registrations under the
+supervision of SAFE.
+All of our shareholders who we know to be subject to the SAFE regulations have completed the initial registrations with the local SAFE branch or qualified banks as
+required by SAFE Circular 37. However, we may not be informed of the identities of all mainland China residents holding direct or indirect interest in our company, and we cannot
+provide any assurance that they will comply with our request to make the necessary registrations or otherwise comply with the requirements of SAFE Circular 37 or other related
+rules. The failure or inability of any shareholder to comply with the registration procedures set forth in these regulations may subject us to fines and legal sanctions, such as
+restrictions on our cross-border investment activities, as well as restrictions on the ability of our mainland China subsidiaries to distribute dividends, or the proceeds from any
+reduction in capital, share transfer or liquidation, to us. Moreover, any failure to comply with the various foreign exchange registration requirements described above could result in
+liability under PRC law for circumventing applicable foreign exchange restrictions. As a result, our business operations and ability to distribute profits to you could be materially
+and adversely affected.
+Any failure to comply with PRC regulations regarding the registration requirements for employee stock incentive plans may subject the PRC plan participants or us to fines
+and other legal or administrative sanctions.
+In February 2012, SAFE promulgated the Notices on Issues Concerning the Foreign Exchange Administration for Domestic Individuals Participating in Stock Incentive
+Plan of Overseas Publicly Listed Company, replacing earlier rules promulgated in 2007. Pursuant to these rules, PRC citizens, as well as non-PRC citizens who resided in mainland
+China for a continuous period of not less than one year, who participate in any stock incentive plan of a company listed outside of mainland China, subject to a few exceptions, are
+required to register with SAFE through a qualified agent in mainland China, which could be the mainland China subsidiaries of such listed company, and complete certain other
+procedures. In addition, an entrusted institution must be retained to handle matters in connection with the exercise or sale of stock options and the purchase or sale of shares and
+interests. We and our executive officers and other employees who are either PRC citizens or non-PRC citizens who have resided in mainland China for a continuous period of not
+less than one year, and who have been granted options are subject to these regulations as our company is listed on the Nasdaq. Failure to complete SAFE registrations may subject
+them to fines of up to RMB300,000 for entities and up to RMB50,000 for individuals, and legal sanctions and may also limit our ability to contribute additional capital into our
+mainland China subsidiaries and limit certain of our mainland China subsidiaries’ ability to distribute dividends to us. We also face regulatory requirements that could restrict our
+ability to adopt additional incentive plans for our directors, executive officers and employees under PRC law. See “Item 4. Information on the Company—B. Business Overview—
+Regulations in the PRC—Regulations Relating to Foreign Exchange—Regulations on Stock Incentive Plans.”
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	59/180
+
+-- 59 of 180 --
+
+Table of Contents
+57
+In addition, the State Administration of Taxation has issued certain circulars concerning employee share options and restricted shares. Under these circulars, our employees
+working in mainland China who exercise share options or are granted restricted shares will be subject to PRC individual income tax. Our mainland China subsidiaries have
+obligations to file documents related to employee share options or restricted shares with the tax authorities and to withhold individual income taxes of those employees who
+exercise their share options. If our employees fail to pay or we fail to withhold their income taxes according to the relevant laws and regulations, we may face sanctions imposed by
+the tax authorities or other mainland China government authorities. See “Item 4. Information on the Company—B. Business Overview—Regulations in the PRC—Regulations
+Relating to Foreign Exchange—Regulations on Stock Incentive Plans.”
+Our use of some leased properties could be challenged by third parties or government authorities, which may cause interruptions to our business operations.
+Certain of our leasehold interests in leased properties in China have not been registered with the PRC government authorities as required by PRC law, which may expose
+us to potential fines if we fail to make the required registrations after receiving notice from the PRC government authorities. In the case of failure to register or file a lease in China,
+the parties to the unregistered lease may be ordered to make rectifications (which would involve registering such lease with the relevant PRC authority) before being subject to
+penalties. The penalty ranges from RMB1,000 to RMB10,000 for each unregistered lease, at the discretion of the relevant PRC authority. The law is not clear as to which of the
+parties, the lessor or the lessee, is liable for the failure to register the lease. Although we have proactively requested that the applicable lessors complete or cooperate with us to
+complete the registration in a timely manner, we are unable to control whether and when such lessors will do so. In the event that a fine or a portion thereof is imposed on the
+lessee, and if we are unable to recover from the lessor any fine we pay, we will bear the cost of the fine. Moreover, certain lessors have not provided us with valid ownership
+certificates or authorization of sublease for our leased properties in China. As a result, there is a risk that these lessors may not have the right to lease such properties to us, in which
+case the lease agreements may be deemed invalid or we may face challenges from the property owners or other third parties regarding our right to occupy the premises. We are not
+aware of any actions, claims or investigations being initiated by third parties or competent governmental authorities with respect to the defects in our leased real properties.
+However, if we are unable to continue our operations on the current premises and cannot find a suitable replacement in a timely manner, our business, results of operations and
+financial condition could be materially and adversely affected.
+If we are classified as a mainland China resident enterprise for PRC income tax purposes, such classification could result in unfavorable tax consequences to us and our non-
+mainland China shareholders or ADS holders.
+Under the PRC Enterprise Income Tax Law and its implementation rules, an enterprise established outside of mainland China with a “de facto management body” within
+mainland China is considered a “resident enterprise” and will be subject to the enterprise income tax on its global income at the rate of 25%. The implementation rules define the
+term “de facto management body” as the body that exercises full and substantial control and overall management over the business, productions, personnel, accounts and properties
+of an enterprise. In 2009, the State Administration of Taxation issued a circular, known as SAT Circular 82, which provides certain specific criteria for determining whether the “de
+facto management body” of a mainland China-controlled enterprise is located in mainland China. Although this circular only applies to enterprises incorporated outside of mainland
+China that are controlled by mainland China enterprises or enterprise groups, not those controlled by individuals, the criteria set forth in the circular may reflect the State
+Administration of Taxation’s general position on how the “de facto management body” test should be applied in determining the tax resident status of all non-mainland China
+enterprises. According to SAT Circular 82, an enterprise incorporated outside of mainland China that is controlled by a mainland China enterprise or enterprise group will be
+regarded as a tax resident of mainland China by virtue of having its “de facto management body” in mainland China and will be subject to PRC enterprise income tax on its global
+income only if all of the following conditions are met: (i) the primary location of the day-to-day operational management is in mainland China; (ii) decisions relating to the
+enterprise’s financial and human resource matters are made or are subject to approval by organizations or personnel in mainland China; (iii) the enterprise’s primary assets,
+accounting books and records, company seals, and board and shareholder resolutions, are located or maintained in mainland China; and (iv) at least 50% of voting board members
+or senior executives habitually reside in mainland China.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	60/180
+
+-- 60 of 180 --
+
+Table of Contents
+58
+We believe that we are not a mainland China resident enterprise for PRC tax purposes. However, the tax resident status of an enterprise is subject to determination by the
+PRC tax authorities and uncertainties remain with respect to the interpretation of the term “de facto management body.” If the PRC tax authorities determine that we are a mainland
+China resident enterprise for enterprise income tax purposes, we could be subject to PRC tax at a rate of 25% on our worldwide income, which could materially reduce our net
+income, and we may be required to withhold a 10% withholding tax from dividends we pay to our shareholders that are non-resident enterprises, including the holders of our ADSs.
+In addition, non-resident enterprise shareholders (including our ADS holders) may be subject to PRC tax on gains realized on the sale or other disposition of ADSs or ordinary
+shares, if such income is treated as sourced from within the PRC. Furthermore, if we are deemed a mainland China resident enterprise, dividends payable to our non-mainland
+China individual shareholders (including our ADS holders) and any gain realized on the transfer of ADSs or ordinary shares by such shareholders may be subject to PRC tax at a
+rate of 10% in the case of non-mainland China enterprises or a rate of 20% in the case of non-mainland China individuals unless a reduced rate is available under an applicable tax
+treaty. It is unclear whether non-mainland China shareholders of our company would be able to claim the benefits of any tax treaties between their country of tax residence and the
+PRC in the event that we are treated as a mainland China resident enterprise. Any such tax may reduce the returns on your investment in the ADSs or ordinary shares.
+We face uncertainty with respect to indirect transfers of equity interests in mainland China resident enterprises by their non-resident holding companies.
+In February 2015, the State Administration of Taxation issued the Public Notice on Certain Corporate Income Tax Matters on Indirect Transfer of Properties by Non-
+Resident Enterprises, or SAT Circular 7. SAT Circular 7 governs the indirect transfer of equity interests of a mainland China resident enterprise and other taxable assets through
+transfer of an intermediate holding company incorporated outside of mainland China. In addition, SAT Circular 7 provides criteria for assessment of reasonable commercial
+purposes and has introduced safe harbors for internal group restructurings and the purchase and sale of equity through a public securities market. SAT Circular 7 also brings
+challenges to both non-mainland China transferor and transferee (or other person who is obligated to pay for the transfer) of taxable assets. Where a non-resident enterprise
+transfers taxable assets indirectly by disposing of the equity interests of a holding company, the non-resident enterprise as either transferor or transferee, or the mainland China
+entity that directly owns the taxable assets, may report the indirect transfer to the tax authorities. Using a “substance over form” principle, the PRC tax authority may disregard the
+existence of the holding company if it lacks a reasonable commercial purpose and was established for the purpose of reducing, avoiding or deferring PRC tax. As a result, gains
+derived from the indirect transfer may be subject to PRC enterprise income tax, and the transferee or other person who is obligated to pay for the transfer is obligated to withhold
+the applicable taxes, currently at a rate of 10% for the transfer of equity interests in a mainland China resident enterprise. Both the transferor and the transferee may be subject to
+penalties under PRC tax laws if the transferee fails to withhold the taxes and the transferor fails to pay the taxes.
+In October 2017, the State Administration of Taxation issued an Announcement on Issues Relating to Withholding at Source of Income Tax of Non-resident Enterprises, or
+SAT Circular 37, which became effective in December 2017. According to SAT Circular 37, where a non-resident enterprise fails to declare the tax payable pursuant to Article 39
+of the Enterprise Income Tax, the tax authority may order it to pay the tax due within required time limits, and the non-resident enterprise shall declare and pay the tax payable
+within such time limits specified by the tax authority. However, if the non-resident enterprise voluntarily declares and pays the tax payable before the tax authority orders it to do so
+within required time limits, it shall be deemed that such enterprise has paid the tax in time.
+We face uncertainties as to the reporting and other implications of certain past and future transactions where mainland China taxable assets are involved, such as
+restructurings carried out outside of mainland China, sale of the shares in our non-mainland China subsidiaries and investments. Our company may be subject to filing obligations
+or taxed if our company is transferor in such transactions, and may be subject to withholding obligations if our company is transferee in such transactions, under SAT Circular 7
+and SAT Circular 37. For transfer of shares in our company by investors who are non-mainland China resident enterprises, our subsidiaries may be requested to assist in the filing
+under the SAT circulars. As a result, we may be required to expend valuable resources to comply with the SAT circulars or to request the transferors from whom we purchase
+taxable assets to comply with these circulars, or to establish that our company should not be taxed under these circulars, which may have a material adverse effect on our financial
+condition and results of operations.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	61/180
+
+-- 61 of 180 --
+
+Table of Contents
+59
+Under PRC laws, the approval of or filing with the CSRC or other PRC government authorities may be required in connection with our previous or future offerings, and, if
+required, we cannot predict whether or for how long we will be able to obtain such approval or complete such filing.
+Pursuant to the M&A Rules, a special purpose vehicle incorporated outside of mainland China that (i) was formed for listing purposes through the acquisition of mainland
+China companies and (ii) is controlled by mainland China persons or entities must obtain the approval of the CSRC before it can list its securities on a stock exchange outside of
+the PRC. Based on the advice of King & Wood Mallesons, our PRC legal counsel, we are of the view that we did not need, and will not need, to obtain the CSRC’s approval under
+the M&A Rules for our previous offerings. However, the interpretation and application of the regulations could change so that we may need to obtain the CSRC’s approval with
+respect to our previous or future offerings. To the extent such CSRC approvals are required, we cannot assure you that we would be able to obtain them in a timely manner. Any
+failure to obtain or delay in obtaining the requisite CSRC approvals for any of our previous or future offerings would subject us to sanctions imposed by the CSRC or other PRC
+regulatory authorities, which could include fines and penalties on our operations in mainland China, restrictions or limitations on our ability to pay dividends outside of mainland
+China.
+The PRC government authorities have recently indicated an intent to exert more oversight and control over securities offerings and other capital markets activities that are
+conducted outside of mainland China. In July 2021, the General Office of the Central Committee of the Communist Party of China and the General Office of the State Council
+issued the Opinions on Strictly Scrutinizing Illegal Securities Activities in Accordance with the Law. These opinions emphasized the need to, among other things, strengthen the
+supervision of listings conducted by companies with significant operations in mainland China. These opinions also proposed the development of a regulatory system to oversee
+companies with significant operations in mainland China that conduct listings in jurisdictions other than mainland China.
+In September 2024, the National Development and Reform Commission of the PRC, or the NDRC, and the Ministry of Commerce jointly issued the Special
+Administrative Measures (Negative List) for Foreign Investment Access (2024 Version), or the 2024 Negative List, which became effective on November 1, 2024. Pursuant to the
+2024 Negative List, a mainland China company that is engaged in business prohibited by the 2024 Negative List must obtain approval from the competent governmental authorities
+to seek an offering and listing of securities outside of mainland China. In addition, the foreign investors of such mainland China company may not be involved in the company’s
+operations and management, and their shareholding percentage is subject to the regulations on mainland China securities investments by foreign investors, which regulations are set
+out in more detail under “Item 4. Information on the Company—B. Business Overview—Regulations in the PRC—Regulations Relating to Foreign Investment.”
+On February 17, 2023, the CSRC released a set of regulations, including the Trial Administrative Measures of Overseas Securities Offering and Listing by Domestic
+Companies and five supporting guidelines, or, collectively, the Filing Measures, which took effect on March 31, 2023. The Filing Measures establish a new filing-based regime for
+regulating direct or indirect offerings and listings outside of mainland China. The Filing Measures require, among others, that the issuers of mainland China companies or their
+main operating entities in mainland China, in the case of indirect offering and listing in jurisdictions outside of mainland China, to file with the CSRC for such offering or listing
+within three working days after submitting the application documents for offerings and listings outside of mainland China. Companies that have already completed such listings or
+offerings before March 31, 2023 are not required to complete the filling procedures immediately but are required to file with the CSRC for their follow-on offerings. For details
+about the Filing Measures, see “Item 4. Information on the Company—B. Business Overview—Regulations in the PRC—Regulations Relating to Listings and M&A Outside of
+Mainland China.”
+If it is determined in the future that approval and filing from the CSRC or other regulatory authorities or other procedures, including the cybersecurity review under the
+Cybersecurity Review Measures, are required for our offerings, it is uncertain whether we can or how long it will take us to obtain such approval or complete such filing
+procedures. Any failure to obtain (including possible rescission of any approvals that had been obtained) or delay in obtaining such approval or completing such filing procedures
+for our offerings could subject us to penalties and sanctions such as fines and penalties on our operations in mainland China, orders limiting our ability to pay dividends outside of
+mainland China, reduction of our operating privileges in mainland China, or delay or restrictions on repatriation of the proceeds from offerings conducted outside of mainland
+China into mainland China. These penalties and sanctions could materially and adversely affect our business, financial condition, results of operations, and prospects, as well as the
+trading price of our securities. Similarly, the CSRC or other PRC regulatory authorities could also require us to halt offerings that we conduct outside of mainland China before
+settlement and delivery of the shares offered. Consequently, if investors engage in trading or hedging activities in anticipation of and prior to settlement and delivery, they do so at
+the risk that settlement and delivery may not occur. In addition, if the CSRC or other regulatory authorities subsequently promulgate new rules or explanations requiring that we
+obtain their approvals or accomplish the required filing or other regulatory procedures for our prior offerings, we may be unable to obtain a waiver of such approval requirements,
+if and when procedures are established to obtain such a waiver. Any uncertainties or negative publicity regarding such approval requirement could materially and adversely affect
+our business, prospects, financial condition, reputation, and the trading price of our listed securities.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	62/180
+
+-- 62 of 180 --
+
+Table of Contents
+60
+The PCAOB had historically been unable to inspect our auditor in relation to their audit work performed for our financial statements and the inability of the PCAOB to
+conduct inspections of our auditor in the past has deprived our investors of the benefits of such inspections.
+Our auditor, the independent registered public accounting firm that issues the audit report included elsewhere in this annual report, as an auditor of companies that are
+traded publicly in the United States and a firm registered with the PCAOB, is subject to laws in the United States pursuant to which the PCAOB conducts regular inspections to
+assess its compliance with the applicable professional standards. The auditor is located in mainland China, a jurisdiction where the PCAOB was historically unable to conduct
+inspections and investigations completely before 2022. As a result, investors in the ADSs or our other securities did not benefit from such PCAOB inspections. The inability of the
+PCAOB to conduct inspections of auditors in mainland China and Hong Kong in the past has made it more difficult for the PCAOB to evaluate the effectiveness of our independent
+registered public accounting firm’s audit procedures or quality control procedures as compared to auditors that are subject to the PCAOB inspections. On December 15, 2022, the
+PCAOB issued a report that vacated its December 16, 2021 determination and removed mainland China and Hong Kong from the list of jurisdictions where it is unable to inspect
+or investigate completely registered public accounting firms. However, if the PCAOB determines in the future that it no longer has full access to inspect and investigate completely
+accounting firms in certain jurisdictions, and we use an accounting firm headquartered in one of these jurisdictions to issue an audit report on our financial statements filed with the
+SEC, investors in the ADSs or our other securities would no longer be able to benefit from PCAOB inspections, which may cause investors and potential investors in our ADSs to
+lose confidence in our audit procedures and reported financial information and the quality of our financial statements.
+Our ADSs may be prohibited from trading in the United States under the HFCA Act in the future if the PCAOB is unable to inspect or investigate completely auditors located
+in mainland China or Hong Kong. The delisting of the ADSs, or the threat of their being delisted, may materially and adversely affect the value of your investment.
+Pursuant to the HFCA Act, if the SEC determines that we have filed audit reports issued by a registered public accounting firm that has not been subject to inspections by
+the PCAOB for two consecutive years, the SEC will prohibit our shares or ADSs from being traded on a national securities exchange or in the over-the-counter trading market in
+the United States.
+On December 16, 2021, the PCAOB issued a report to notify the SEC of its determination that the PCAOB was unable to inspect or investigate completely registered
+public accounting firms headquartered in mainland China or Hong Kong and our auditor was subject to that determination. In May 2022, the SEC conclusively listed us as a
+Commission-Identified Issuer under the HFCA Act following the filing of our annual report on Form 20-F for the fiscal year ended December 31, 2021. On December 15, 2022, the
+PCAOB removed mainland China and Hong Kong from the list of jurisdictions where it is unable to inspect or investigate completely registered public accounting firms. As of the
+date of this annual report, the PCAOB has not issued any new determination that it is unable to inspect or investigate completely registered public accounting firms headquartered
+in any jurisdiction. For this reason, we do not expect to be identified as a Commission-Identified Issuer under the HFCA Act after we file this annual report on Form 20-F.
+Each year, the PCAOB will determine whether it can inspect and investigate completely audit firms in mainland China and Hong Kong, among other jurisdictions. If the
+PCAOB determines in the future that it no longer has full access to inspect and investigate completely accounting firms in mainland China and Hong Kong and we use an
+accounting firm headquartered in one of these jurisdictions to issue an audit report on our financial statements to be filed with the SEC, we would be identified as a Commission-
+Identified Issuer following the filing of the annual report on Form 20-F for the relevant fiscal year. In accordance with the HFCA Act, our securities would be prohibited from being
+traded on a national securities exchange or in the over-the-counter trading market in the United States if we are identified as a Commission-Identified Issuer for two consecutive
+years in the future. If our shares and ADSs are prohibited from trading in the United States, there is no certainty that we will be able to list on a non-U.S. exchange or that a market
+for our shares will develop outside of the United States. A prohibition of being able to trade in the United States would substantially impair your ability to sell or purchase our
+ADSs when you wish to do so, and the risk and uncertainty associated with delisting would have a negative impact on the price of our ADSs. Also, such a prohibition would
+significantly affect our ability to raise capital on terms acceptable to us, or at all, which would have a material adverse impact on our business, financial condition, and prospects.
+2025/9/21 07:50 	PDD Holdings Inc._December 31, 2024
+https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm 	63/180
+
+-- 63 of 180 --
+
+Table of Contents
+61
+It may be difficult for non-PRC regulators to conduct investigations or collect evidence within China.
+Shareholder claims or regulatory investigations that are common in the United States generally are difficult to pursue as a matter of law or practicality in China. For
+example, in China, there are significant legal and other obstacles to providing information needed for regulatory investigations or litigation initiated outside China. Although the
+authorities in China may establish a regulatory cooperation mechanism with the securities regulatory authorities of another country or region to implement cross-border supervision
+and administration, such cooperation with the securities regulatory authorities in the Unities States may not be efficient in the absence of a mutual and practical cooperation
+mechanism. Furthermore, according to Article 177 of the PRC Securities Law, or Article 177, which became effective in March 2020, no securities regulator outside of China is
+allowed to directly conduct investigations or collect evidence within the territory of the PRC. While detailed interpretation of or implementation of rules under Article 177 have yet
+to be promulgated, the inability for such securities regulator to directly conduct investigations or evidence collection activities within China may further increase difficulties faced
+by you in protecting your interests.
