@@ -220,15 +220,15 @@ export default function FinancialsPage() {
       </div>
 
       {/* Tab导航 */}
-      <div className="flex gap-1 bg-white rounded-lg border border-pdd-border p-1">
+      <div className="flex gap-1 bg-slate-100 rounded-lg p-1 w-fit">
         {tabs.map((t) => (
           <button
             key={t.key}
             onClick={() => setTab(t.key)}
-            className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
+            className={`px-4 py-2 text-sm rounded-md transition-colors ${
               tab === t.key
-                ? 'bg-pdd-navy text-white'
-                : 'text-pdd-muted hover:text-pdd-navy hover:bg-pdd-light'
+                ? 'bg-white text-pdd-navy font-semibold shadow-sm'
+                : 'text-pdd-muted hover:text-pdd-navy'
             }`}
           >
             {t.label}

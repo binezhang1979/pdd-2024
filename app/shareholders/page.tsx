@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Landmark } from 'lucide-react'
+import { Users } from 'lucide-react'
 import {
   shareholderStructure,
   shareCapital,
@@ -452,7 +452,7 @@ export default function ShareholdersPage() {
     <div className="p-8">
       {/* 页眉 */}
       <div className="flex items-center gap-3 mb-6">
-        <Landmark className="w-6 h-6 text-pdd-accent" />
+        <Users className="w-6 h-6 text-pdd-accent" />
         <h1 className="text-2xl font-bold text-pdd-navy">股东与管理层</h1>
       </div>
 

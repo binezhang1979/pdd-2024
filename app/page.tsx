@@ -1,11 +1,13 @@
 'use client'
 
 import dynamic from 'next/dynamic'
-import { AlertTriangle } from 'lucide-react'
-import { riskFactors } from '@/data/pdd2024'
+import Link from 'next/link'
+import { AlertTriangle, ShoppingCart, Globe, Truck, Clock, ArrowRight } from 'lucide-react'
+import { riskFactors, revenueBreakdown, convertibleBonds } from '@/data/pdd2024'
 
 const RevenueChart = dynamic(() => import('@/components/charts/RevenueChart'), { ssr: false })
 const NetIncomeChart = dynamic(() => import('@/components/charts/NetIncomeChart'), { ssr: false })
+const RevenueStructureChart = dynamic(() => import('@/components/charts/RevenueStructureChart'), { ssr: false })
 
 // 每类风险中标注为"关键"的条目（与风险因素页一致）
 const keyRiskItems: Record<string, string[]> = {
@@ -49,7 +51,42 @@ const levelStyle = {
   low: { label: '低', color: '#2e8b57', bg: '#f0fdf4' },
 }
 
+// 业务快照
+const businessSnapshots = [
+  {
+    name: '拼多多',
+    icon: ShoppingCart,
+    color: '#e8651a',
+    bg: 'bg-orange-50',
+    desc: '国内电商主平台，首创"拼团"模式，覆盖农产品到消费电子全品类',
+    metric: { label: 'VIE收入占比', value: '22.5%', note: '持续下降（2022年56.2%）' },
+    href: '/business',
+  },
+  {
+    name: 'Temu',
+    icon: Globe,
+    color: '#1a3a5c',
+    bg: 'bg-blue-50',
+    desc: '2022年9月上线的全球电商平台，覆盖北美、欧洲、大洋洲等主要市场',
+    metric: { label: '交易服务收入增速', value: '+108%', note: 'YoY，活跃商家及客单价双增' },
+    href: '/business',
+  },
+  {
+    name: '多多买菜',
+    icon: Truck,
+    color: '#2e8b57',
+    bg: 'bg-emerald-50',
+    desc: '次日达生鲜自提服务，连接本地农户与消费者，整合在拼多多App内',
+    metric: { label: '模式', value: '次日自提', note: '无需送货上门，降低履约成本' },
+    href: '/business',
+  },
+]
+
 export default function OverviewPage() {
+  // 收入结构变化关键数据
+  const r2023 = revenueBreakdown[1]
+  const r2024 = revenueBreakdown[2]
+
   return (
     <div className="p-8">
       {/* 页眉 */}
@@ -74,7 +111,7 @@ export default function OverviewPage() {
         ))}
       </div>
 
-      {/* 图表 */}
+      {/* 图表行：收入趋势 + 净利润趋势 */}
       <div className="grid grid-cols-2 gap-5 mb-8">
         <div className="bg-white rounded-xl border border-pdd-border p-5">
           <h3 className="text-sm font-semibold text-pdd-navy">收入趋势（2022-2024）</h3>
@@ -89,6 +126,111 @@ export default function OverviewPage() {
           <p className="text-xs text-pdd-muted mb-3">净利润（亿元）</p>
           <div className="h-72">
             <NetIncomeChart />
+          </div>
+        </div>
+      </div>
+
+      {/* 新增：收入结构变化 */}
+      <div className="bg-white rounded-xl border border-pdd-border p-5 mb-8">
+        <div className="flex items-center justify-between mb-1">
+          <h3 className="text-sm font-semibold text-pdd-navy">收入结构变化</h3>
+          <Link href="/revenue" className="text-xs text-pdd-accent hover:underline flex items-center gap-1">
+            详细分析 <ArrowRight size={12} />
+          </Link>
+        </div>
+        <p className="text-xs text-pdd-muted mb-4">交易服务占比从 {r2023.transactionServicesPct}% 跃升至 {r2024.transactionServicesPct}%，接近与在线营销持平</p>
+        <div className="grid grid-cols-[1fr_280px] gap-6">
+          <div className="h-56">
+            <RevenueStructureChart />
+          </div>
+          <div className="flex flex-col justify-center gap-3">
+            <div className="rounded-lg border border-pdd-border p-3">
+              <div className="flex items-center gap-2 mb-1">
+                <span className="w-2.5 h-2.5 rounded-sm" style={{ backgroundColor: '#e8651a' }} />
+                <span className="text-xs text-pdd-muted">在线营销服务</span>
+              </div>
+              <div className="text-lg font-bold text-pdd-navy">¥{Math.round(r2024.onlineMarketing / 100_000)}亿</div>
+              <div className="text-xs text-pdd-muted">{r2024.onlineMarketingPct}% · YoY +{((r2024.onlineMarketing / r2023.onlineMarketing - 1) * 100).toFixed(0)}%</div>
+            </div>
+            <div className="rounded-lg border border-pdd-border p-3">
+              <div className="flex items-center gap-2 mb-1">
+                <span className="w-2.5 h-2.5 rounded-sm" style={{ backgroundColor: '#1a3a5c' }} />
+                <span className="text-xs text-pdd-muted">交易服务</span>
+              </div>
+              <div className="text-lg font-bold text-pdd-navy">¥{Math.round(r2024.transactionServices / 100_000)}亿</div>
+              <div className="text-xs text-pdd-green">{r2024.transactionServicesPct}% · YoY +{((r2024.transactionServices / r2023.transactionServices - 1) * 100).toFixed(0)}%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* 新增：业务快照 */}
+      <div className="mb-8">
+        <div className="flex items-center justify-between mb-4">
+          <h3 className="text-base font-bold text-pdd-navy">业务快照</h3>
+          <Link href="/business" className="text-xs text-pdd-accent hover:underline flex items-center gap-1">
+            业务详情 <ArrowRight size={12} />
+          </Link>
+        </div>
+        <div className="grid grid-cols-3 gap-5">
+          {businessSnapshots.map((biz) => {
+            const Icon = biz.icon
+            return (
+              <Link key={biz.name} href={biz.href} className="group">
+                <div className="bg-white rounded-xl border border-pdd-border p-5 h-full transition-all group-hover:border-pdd-accent/30 group-hover:shadow-sm">
+                  <div className="flex items-center gap-2.5 mb-3">
+                    <div className={`w-8 h-8 rounded-lg ${biz.bg} flex items-center justify-center`}>
+                      <Icon size={16} style={{ color: biz.color }} />
+                    </div>
+                    <h4 className="text-sm font-semibold text-pdd-navy">{biz.name}</h4>
+                  </div>
+                  <p className="text-xs text-slate-600 mb-3 leading-relaxed">{biz.desc}</p>
+                  <div className="bg-pdd-light rounded-lg p-2.5">
+                    <div className="text-xs text-pdd-muted">{biz.metric.label}</div>
+                    <div className="text-sm font-bold text-pdd-navy">{biz.metric.value}</div>
+                    <div className="text-xs text-pdd-muted">{biz.metric.note}</div>
+                  </div>
+                </div>
+              </Link>
+            )
+          })}
+        </div>
+      </div>
+
+      {/* 新增：可转债到期提醒 */}
+      <div className="bg-amber-50 rounded-xl border border-amber-200 p-5 mb-8">
+        <div className="flex items-start gap-3">
+          <div className="w-8 h-8 rounded-lg bg-amber-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <Clock size={16} className="text-amber-600" />
+          </div>
+          <div className="flex-1">
+            <div className="flex items-center justify-between">
+              <h3 className="text-sm font-semibold text-pdd-navy">可转债到期提醒</h3>
+              <Link href="/convertible-bonds" className="text-xs text-pdd-accent hover:underline flex items-center gap-1">
+                详细条款 <ArrowRight size={12} />
+              </Link>
+            </div>
+            <p className="text-xs text-slate-600 mt-1 mb-3">
+              {convertibleBonds.name}将于 <span className="font-semibold text-amber-700">{convertibleBonds.maturityDate}</span> 到期
+            </p>
+            <div className="grid grid-cols-4 gap-4">
+              <div>
+                <div className="text-xs text-pdd-muted">原始发行额</div>
+                <div className="text-sm font-bold text-pdd-navy">US${(convertibleBonds.principalAmount / 1e9).toFixed(0)}0亿</div>
+              </div>
+              <div>
+                <div className="text-xs text-pdd-muted">已回购</div>
+                <div className="text-sm font-bold text-pdd-navy">US${(convertibleBonds.repurchasedAmount / 1e9).toFixed(2)}亿</div>
+              </div>
+              <div>
+                <div className="text-xs text-pdd-muted">剩余待偿</div>
+                <div className="text-sm font-bold text-amber-700">US${(convertibleBonds.remainingPrincipal / 1e8).toFixed(2)}亿</div>
+              </div>
+              <div>
+                <div className="text-xs text-pdd-muted">票面利率</div>
+                <div className="text-sm font-bold text-pdd-navy">{convertibleBonds.couponRate}%（零息）</div>
+              </div>
+            </div>
           </div>
         </div>
       </div>

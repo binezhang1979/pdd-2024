@@ -1,5 +1,6 @@
 'use client'
 
+import { Fragment } from 'react'
 import dynamic from 'next/dynamic'
 import { PieChart } from 'lucide-react'
 import { expenseAnalysis } from '@/data/pdd2024'
@@ -83,14 +84,14 @@ export default function ExpensesPage() {
                   >
                     <td className={`py-2.5 pr-4 text-pdd-navy ${cls}`}>{item.label}</td>
                     {rows.map((r) => (
-                      <>
-                        <td key={`${r.year}-v`} className={`text-right py-2.5 px-2 text-pdd-navy ${cls}`}>
+                      <Fragment key={r.year}>
+                        <td className={`text-right py-2.5 px-2 text-pdd-navy ${cls}`}>
                           {r[item.key].value}
                         </td>
-                        <td key={`${r.year}-p`} className={`text-right py-2.5 px-2 text-pdd-muted ${cls}`}>
+                        <td className={`text-right py-2.5 px-2 text-pdd-muted ${cls}`}>
                           {typeof r[item.key].pct === 'number' ? `${r[item.key].pct}%` : r[item.key].pct + '%'}
                         </td>
-                      </>
+                      </Fragment>
                     ))}
                   </tr>
                 )

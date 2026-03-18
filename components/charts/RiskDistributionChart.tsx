@@ -28,13 +28,14 @@ export default function RiskDistributionChart() {
       bottom: 0,
       itemWidth: 12,
       itemHeight: 12,
+      itemGap: 14,
       textStyle: { color: '#64748b', fontSize: 11 },
     },
     series: [
       {
         type: 'pie',
         radius: ['42%', '72%'],
-        center: ['50%', '45%'],
+        center: ['50%', '38%'],
         avoidLabelOverlap: true,
         itemStyle: {
           borderRadius: 4,

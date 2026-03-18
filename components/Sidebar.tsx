@@ -10,9 +10,10 @@ import {
   PieChart,
   Users,
   Scale,
-  Landmark,
+  ArrowRightLeft,
   AlertTriangle,
   Network,
+  Mic,
 } from 'lucide-react'
 import clsx from 'clsx'
 
@@ -25,8 +26,9 @@ const nav = [
   { href: '/shareholders',      icon: Users,           label: '股东与管理层' },
   { href: '/structure',         icon: Network,         label: '公司架构' },
   { href: '/regulation',        icon: Scale,           label: '监管环境' },
-  { href: '/convertible-bonds', icon: Landmark,        label: '可转债' },
+  { href: '/convertible-bonds', icon: ArrowRightLeft,   label: '可转债' },
   { href: '/risks',             icon: AlertTriangle,   label: '风险因素' },
+  { href: '/earnings-call',    icon: Mic,             label: '电话会议纪要' },
 ]
 
 export default function Sidebar() {

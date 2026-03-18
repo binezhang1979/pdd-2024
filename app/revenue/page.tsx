@@ -3,6 +3,7 @@
 import dynamic from 'next/dynamic'
 import { TrendingUp, Megaphone, ShoppingCart } from 'lucide-react'
 import { revenueBreakdown } from '@/data/pdd2024'
+import Tooltip from '@/components/Tooltip'
 
 const RevenueChart = dynamic(() => import('@/components/charts/RevenueChart'), { ssr: false })
 
@@ -156,11 +157,23 @@ export default function RevenuePage() {
           <span className="text-xs text-pdd-muted">20-F, pp.94-96</span>
         </div>
         <div className="text-sm text-pdd-muted leading-relaxed space-y-2">
-          <p>
+          <div>
             <strong className="text-pdd-navy">收入结构深度转型：</strong>
             2022年在线营销服务占收入的78.8%，到2024年降至50.3%，而交易服务从21.2%升至49.7%。
-            这一结构性变化主要受消费场景和商品品类多样化带动的商家增值服务需求增长驱动。
-          </p>
+            这一结构性变化主要受活跃商家平均交易服务收入提升及活跃商家数量增长驱动，背后是平台持续向商家推广多元化的
+            <Tooltip trigger="增值服务">
+              <span className="text-xs font-semibold text-pdd-navy block mb-1.5">平台增值服务（Value-added Services）</span>
+              <ul className="text-xs text-slate-600 space-y-1.5">
+                <li><span className="font-medium text-pdd-navy">履约与物流支持</span> — 仓储履约服务（如多多买菜）、电子面单系统、包裹追踪等</li>
+                <li><span className="font-medium text-pdd-navy">数字化运营工具</span> — 库存预测、供应链追踪、商品展示优化、ROI分析、异常订单预警等</li>
+                <li><span className="font-medium text-pdd-navy">C2M 产品研发</span> — 基于消费者数据向工厂型商家提供产品偏好洞察，支持定制化生产与自主品牌建设</li>
+                <li><span className="font-medium text-pdd-navy">商家培训与咨询</span> — 通过"多多大学"提供店铺管理、用户行为分析、营销工具使用等培训</li>
+                <li><span className="font-medium text-pdd-navy">品质检测与认证</span> — 针对农产品等品类提供质检方案，认证商品获优先流量与溢价</li>
+              </ul>
+              <span className="text-[10px] text-pdd-muted block mt-2">来源：财报及财报电话会议披露</span>
+            </Tooltip>
+            。
+          </div>
           <p>
             <strong className="text-pdd-navy">增速差异显著：</strong>
             交易服务2023年同比增长241%，2024年继续增长108%，远超在线营销服务的增速（2023年49%、2024年29%）。

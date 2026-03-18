@@ -1,6 +1,6 @@
 'use client'
 
-import { Landmark, AlertTriangle } from 'lucide-react'
+import { ArrowRightLeft, AlertTriangle } from 'lucide-react'
 import { convertibleBonds } from '@/data/pdd2024'
 
 const coreMetrics = [
@@ -25,7 +25,7 @@ export default function ConvertibleBondsPage() {
       {/* 页眉 */}
       <div className="flex items-center gap-3 mb-8">
         <div className="w-10 h-10 bg-pdd-light rounded-lg flex items-center justify-center">
-          <Landmark className="w-5 h-5 text-pdd-accent" />
+          <ArrowRightLeft className="w-5 h-5 text-pdd-accent" />
         </div>
         <div>
           <h1 className="text-2xl font-bold text-pdd-navy">可转债</h1>

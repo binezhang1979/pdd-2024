@@ -845,6 +845,70 @@ export const platformOperations = {
 }
 
 // ═══════════════════════════════════════════
+// 实体分部收入（Selected Condensed Consolidated Statements of Income）
+// 来源：20-F, p.14 (PDF p.17)
+// ═══════════════════════════════════════════
+export const entityRevenue = [
+  {
+    year: '2022',
+    vieAndSubs: 103_631_702,
+    otherSubs: 66_770_734,
+    hangzhouWeimi: 837_973,
+    pddHoldings: 0,
+    eliminations: -40_682_820,
+    consolidated: 130_557_589,
+  },
+  {
+    year: '2023',
+    vieAndSubs: 131_868_973,
+    otherSubs: 194_028_064,
+    hangzhouWeimi: 892_863,
+    pddHoldings: 0,
+    eliminations: -79_150_695,
+    consolidated: 247_639_205,
+  },
+  {
+    year: '2024',
+    vieAndSubs: 121_108_780,
+    otherSubs: 343_110_569,
+    hangzhouWeimi: 744_852,
+    pddHoldings: 0,
+    eliminations: -71_128_104,
+    consolidated: 393_836_097,
+  },
+]
+
+export const entityNetIncome = [
+  {
+    year: '2022',
+    vieAndSubs: 33_595_051,
+    otherSubs: -1_404_364,
+    hangzhouWeimi: 47_567,
+    pddHoldings: 31_538_062,
+    eliminations: -32_238_254,
+    consolidated: 31_538_062,
+  },
+  {
+    year: '2023',
+    vieAndSubs: 23_398_906,
+    otherSubs: 36_649_892,
+    hangzhouWeimi: 64_191,
+    pddHoldings: 60_026_544,
+    eliminations: -60_112_989,
+    consolidated: 60_026_544,
+  },
+  {
+    year: '2024',
+    vieAndSubs: 22_921_391,
+    otherSubs: 89_405_675,
+    hangzhouWeimi: 154_636,
+    pddHoldings: 112_434_512,
+    eliminations: -112_481_702,
+    consolidated: 112_434_512,
+  },
+]
+
+// ═══════════════════════════════════════════
 // 回购计划
 // ═══════════════════════════════════════════
 // 注：20-F p.132 "Purchases of Equity Securities by the Issuer" 标注 "Not applicable"
